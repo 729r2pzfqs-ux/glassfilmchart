@@ -605,3 +605,115 @@ states:
     cite: "Maine Revised Statutes Title 29-A, section 1916"
     sources:
       - {label: "Title 29-A, section 1916 (Maine Legislature)", url: "https://legislature.maine.gov/statutes/29-A/title29-Asec1916.html"}
+  - slug: montana
+    name: Montana
+    abbr: MT
+    front: 24
+    front_text: "At least 24% light transmission."
+    back: {car: 14, mpv: any}
+    rear: {car: 14, mpv: any}
+    rear_text: "At least 14% on cars. The limit behind the front seat does not apply to a multipurpose vehicle, van or bus."
+    windshield: "Only clear, transparent film below the AS-1 line. Above it, film may not be red, yellow or amber."
+    reflect: "No more than 35% luminous reflectance."
+    tolerance: "None stated in the statute."
+    medical: "The section read for this page does not set out a medical waiver."
+    extra: "Hearses, ambulances and government vehicles are exempt, as are multipurpose vehicles with factory-installed tint."
+    cite: "Montana Code Annotated section 61-9-405"
+    sources:
+      - {label: "MCA 61-9-405 (Justia copy of the 2021 code)", url: "https://law.justia.com/codes/montana/2021/title-61/chapter-9/part-4/section-61-9-405"}
+  - slug: delaware
+    name: Delaware
+    abbr: DE
+    front: 70
+    front_text: "The glass must meet the federal glazing standard in force when the vehicle was built, which requires 70% light transmittance. Any aftermarket tint needs a certificate saying it meets that standard."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "The statute covers only the windshield, the front side windows and the side wings. It sets no limit for windows behind the driver."
+    windshield: "A transparent strip along the top edge, outside the AS-1 area. The rest must meet the federal glazing standard."
+    reflect: "The statute gives no reflectance figure."
+    tolerance: "None stated in the statute."
+    medical: "A signed statement from a physician, osteopath or optometrist that tint is medically necessary prevents a conviction."
+    extra: "A validated inspection notice from the Division of Motor Vehicles that certifies compliance is a valid defence."
+    cite: "Delaware Code Title 21, section 4313"
+    sources:
+      - {label: "21 Del. C. 4313 (Justia copy of the 2025 code)", url: "https://law.justia.com/codes/delaware/title-21/chapter-43/subchapter-i/section-4313/"}
+  - slug: south-dakota
+    name: South Dakota
+    abbr: SD
+    front: 35
+    front_text: "Combined light transmittance of at least 35%."
+    back: {car: 20, mpv: 20}
+    rear: {car: 20, mpv: 20}
+    rear_text: "At least 20% on windows behind the driver's seat."
+    windshield: "No film below the AS-1 line or below the lowest point of the sun visor."
+    reflect: "One-way glass is covered by the same limits. The sections give no reflectance figure."
+    tolerance: "An enforcement tolerance of 9% applies to both limits."
+    medical: "The sections read for this page contain no medical exemption."
+    extra: "A violation is a Class 2 misdemeanor. The officer must note the tint meter's serial number and certification date on the citation. The limits apply to vehicles registered in South Dakota."
+    cite: "South Dakota Codified Laws sections 32-15-2.4, 32-15-2.5 and 32-15-2.9"
+    sources:
+      - {label: "SDCL chapter 32-15 (South Dakota Legislature)", url: "https://sdlegislature.gov/Statutes/32-15"}
+  - slug: alaska
+    name: Alaska
+    abbr: AK
+    front: 70
+    front_text: "At least 70% light transmittance on the driver and front passenger windows."
+    back: {car: 40, mpv: any}
+    rear: {car: 40, mpv: any}
+    rear_text: "At least 40% on cars. Vehicles the manufacturer labels as multipurpose follow the federal glazing standard instead, which sets no limit behind the driver."
+    windshield: "A strip in the top 5 inches only."
+    reflect: "Mirrored tint is banned on every window. Tint must be green, grey, bronze or neutral smoke."
+    tolerance: "Measurements allow a variance of plus or minus 3."
+    medical: "Darker tint is allowed with a yearly certification from a physician licensed in Alaska, kept in the vehicle."
+    extra: "The limits come from a Department of Public Safety regulation."
+    cite: "Alaska Administrative Code 13 AAC 04.223"
+    sources:
+      - {label: "13 AAC 04.223, tinted vehicle windows (Justia)", url: "https://regulations.justia.com/states/alaska/title-13/part-1/chapter-04/article-4/section-13-aac-04-223"}
+  - slug: vermont
+    name: Vermont
+    abbr: VT
+    front: none
+    front_text: "No film or other material is allowed on the vent and side windows beside the driver without a medical exemption."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Windows behind the driver may be tinted or obstructed if the vehicle has a mirror on each side with a clear view behind."
+    windshield: "No tint. Only small stickers in set corners, a mirror and a toll transponder are allowed."
+    reflect: "The statute gives no reflectance figure."
+    tolerance: "The statute contains no percentages, so there is nothing to apply a tolerance to."
+    medical: "The Commissioner of Motor Vehicles can grant an exemption for the front side windows with a physician's or optometrist's certificate, renewed every 4 years."
+    extra: "A medical exemption ends when the vehicle is sold, and the seller must remove the tint."
+    cite: "Vermont Statutes Annotated Title 23, section 1125"
+    sources:
+      - {label: "23 V.S.A. 1125 (Vermont General Assembly)", url: "https://legislature.vermont.gov/statutes/section/23/013/01125"}
+  - slug: wyoming
+    name: Wyoming
+    abbr: WY
+    front: 28
+    front_text: "Total light transmission of at least 28%, with non-reflective film."
+    back: {car: 28, mpv: any}
+    rear: {car: 28, mpv: any}
+    rear_text: "At least 28% on cars. Windows behind the driver on trucks, buses, motor homes and multipurpose passenger vehicles are exempt."
+    windshield: "A non-reflective strip above the AS-1 line or in the top 5 inches, whichever is higher, not red, yellow or amber."
+    reflect: "No more than 20% luminous reflectance."
+    tolerance: "None stated in the statute."
+    medical: "With a certificate from the state, based on a physician's or optometrist's statement, side and rear windows may go down to 25%."
+    extra: "Film applied before 1 July 1996 may be as dark as 13% on side and rear windows."
+    cite: "Wyoming Statutes section 31-5-962"
+    sources:
+      - {label: "W.S. 31-5-962 (FindLaw copy, current to January 2024)", url: "https://codes.findlaw.com/wy/title-31-motor-vehicles/wy-st-sect-31-5-962/"}
+  - slug: washington-dc
+    name: Washington DC
+    abbr: DC
+    front: 70
+    front_text: "At least 70% light transmittance. Minivans may go to 55%."
+    back: {car: 50, mpv: 50}
+    rear: {car: 50, mpv: 50}
+    rear_text: "At least 50%. On minivans the rear side windows and rear window may go to 35%."
+    windshield: "At least 70%, except above the AS-1 line or in the top 5 inches."
+    reflect: "The section gives no reflectance figure."
+    tolerance: "None stated in the section."
+    medical: "The DMV Director can exempt vehicles whose owners have a medical condition that requires darker windows."
+    extra: "A first violation is a 50 dollar citation, and the vehicle must pass inspection within 5 business days or face a fine of up to 1,000 dollars. The darker limits apply to minivans only, not to SUVs or pickups."
+    cite: "Code of the District of Columbia section 50-2207.02"
+    sources:
+      - {label: "D.C. Code 50-2207.02 (Council of the District of Columbia)", url: "https://code.dccouncil.gov/us/dc/council/code/sections/50-2207.02"}
