@@ -548,6 +548,29 @@ def build_percent_hub():
          body, [cld])
 
 
+def shade_states(pct):
+    """Where a window that meters at pct% is legal, from the checked state data."""
+    def ok(v):
+        return v == "any" or (isinstance(v, int) and v <= pct)
+    def links(rows):
+        return ", ".join(f'<a href="/tint-laws/{x["slug"]}/">{esc(x["name"])}</a>' for x in rows)
+    front = sorted((x for x in STATES if ok(x["front"])), key=lambda x: x["name"])
+    back = sorted((x for x in STATES if ok(x["back"]["car"])), key=lambda x: x["name"])
+    n = len(STATES)
+    def para(rows, where):
+        if not rows:
+            return f"<p><strong>{where}:</strong> none of the {n} states we have checked allow a window this dark.</p>"
+        if len(rows) == n:
+            return f"<p><strong>{where}:</strong> legal in all {n} states we have checked.</p>"
+        return f"<p><strong>{where}:</strong> legal in {len(rows)} of {n} checked states: {links(rows)}.</p>"
+    return (f'<h2>States where {pct}% tint is legal</h2>'
+            f'<p>This list counts a window that meters at {pct}% through film and glass together. '
+            f'A {pct}% film on factory glass reads lower, so it needs a limit a few points below {pct}%. '
+            f'The numbers come from our <a href="/tint-laws/">state tint law pages</a>, each checked against the state\'s own source on {LAW_CHECKED}.</p>'
+            + para(front, "Front side windows") + para(back, "Rear side windows of a car")
+            + '<p>SUVs, pickups and vans are often allowed darker glass behind the driver. Each state page has the details.</p>')
+
+
 def build_percent_pages():
     by = {t["pct"]: t for t in TINT_LIST}
     for i, t in enumerate(TINT_LIST):
@@ -591,6 +614,7 @@ def build_percent_pages():
 <h2>Where {pct}% tint is used</h2><p>{t['uses']}</p>
 <h2>Is {pct}% tint legal?</h2><p>{t['legal']}</p>
 <p>Check your exact combination in the <a href="/vlt-calculator/">VLT calculator</a>.</p>
+{shade_states(pct)}
 </div>
 {LAW_NOTE}
 <h2>{pct}% compared with nearby shades</h2>
