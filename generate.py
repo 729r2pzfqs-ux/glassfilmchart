@@ -495,7 +495,7 @@ def build_home():
           {"@context": "https://schema.org", "@type": "WebApplication", "name": "Window Tint Visualiser",
            "url": SITE + "/tint-visualizer/", "applicationCategory": "UtilitiesApplication",
            "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]
-    page("/", "Window Tint Visualiser, Percentage Chart & Film Guides | GlassFilmChart",
+    page("/", "Window Tint Visualiser, Percentage Chart and Film Guides",
          "See any window tint percentage on a car, from outside and from the driver's seat, day and night. Plus a VLT calculator and plain guides to home window film.",
          body, ld, hero=hero, scripts=["visualizer.js"])
 
@@ -1163,7 +1163,7 @@ def build_static_pages():
 <h2>Hosting and server logs</h2>
 <p>The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address when your browser requests a page, as described in GitHub's privacy statement.</p>
 <h2>Analytics and advertising</h2>
-<p>We use Google Analytics and Ahrefs Web Analytics to count visits. Ahrefs Web Analytics sets no cookies and does not identify individual visitors. We may use advertising to fund the site. Where these services set cookies or process personal data, visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent first, and nothing is stored for those purposes until consent is given. Third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalised advertising at <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>.</p>
+<p>We use Google Analytics and Ahrefs Web Analytics to count visits. Ahrefs Web Analytics sets no cookies and does not identify individual visitors. We may use advertising to fund the site. Where these services set cookies or process personal data, visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent first, and nothing is stored for those purposes until consent is given. Third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalised advertising at <a href="https://adssettings.google.com/" rel="noopener">Google Ads Settings</a>.</p>
 <h2>Affiliate links</h2>
 <p>Some pages may contain affiliate links. If you buy through such a link we may earn a commission at no extra cost to you. Affiliate links are marked as sponsored.</p>
 <h2>Your rights</h2>
