@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLT Calculator: Net Tint of Film Plus Factory Glass</title>
+<meta name="description" content="Work out your real tint percentage. Film and factory glass multiply, so 35% film on 75% glass reads about 26%. Find the film that meets a legal limit.">
+<link rel="canonical" href="https://glassfilmchart.com/vlt-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VLT Calculator: Net Tint of Film Plus Factory Glass">
+<meta property="og:description" content="Work out your real tint percentage. Film and factory glass multiply, so 35% film on 75% glass reads about 26%. Find the film that meets a legal limit.">
+<meta property="og:url" content="https://glassfilmchart.com/vlt-calculator/">
+<meta property="og:site_name" content="GlassFilmChart">
+<meta property="og:image" content="https://glassfilmchart.com/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1A20">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://glassfilmchart.com/"}, {"@type": "ListItem", "position": 2, "name": "VLT calculator"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate combined VLT?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the transmissions as decimals. A 35% film on 75% glass is 0.35 times 0.75, which is 0.2625, or about 26% VLT."}}, {"@type": "Question", "name": "What is the VLT of factory car glass?", "acceptedAnswer": {"@type": "Answer", "text": "Ordinary factory side glass usually measures somewhere between 70 and 85% VLT. Factory privacy glass on the rear of SUVs and trucks is much darker, commonly around 15 to 25%. The only way to know your own glass is to measure it with a tint meter."}}, {"@type": "Question", "name": "What happens if I put tint over tint?", "acceptedAnswer": {"@type": "Answer", "text": "The layers multiply as well. Two layers of 35% film give about 12% before the glass is counted. Stacking film can also cause distortion and is not recommended by most manufacturers."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="6" fill="#0B6E78"/><rect x="6" y="6" width="5" height="20" rx="1.5" fill="#fff" opacity=".92"/><rect x="13.5" y="6" width="5" height="20" rx="1.5" fill="#fff" opacity=".55"/><rect x="21" y="6" width="5" height="20" rx="1.5" fill="#fff" opacity=".22"/></svg><span>GlassFilm<span>Chart</span></span></a>
+    <nav class="nav" aria-label="Main"><a href="/tint-visualizer/">Tint visualiser</a><a href="/tint-percentages/">Tint percentages</a><a href="/vlt-calculator/" aria-current="page">VLT calculator</a><a href="/window-tint-types/">Film types</a><a href="/home-window-film/">Home film</a></nav>
+  </div>
+</header>
+<main id="main-content"><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> &rsaquo; VLT calculator</p>
+<h1>VLT calculator: film plus factory glass</h1>
+<p class="answer"><strong>Net VLT is the film percentage multiplied by the glass percentage.</strong> A 35% film on 75% factory glass measures about 26%, not 35%. Enter your numbers to see what a tint meter would read.</p>
+<div class="calc">
+  <div class="calc-grid">
+    <div><label for="vlt-glass">Factory glass VLT (%)<span class="hint">Typical clear car glass is 70 to 85. Use 75 if unsure.</span></label>
+      <input id="vlt-glass" type="number" inputmode="decimal" min="1" max="100" value="75"></div>
+    <div><label for="vlt-film">Film VLT (%)<span class="hint">The percentage printed on the film.</span></label>
+      <input id="vlt-film" type="number" inputmode="decimal" min="1" max="100" value="35"></div>
+    <div><label for="vlt-film2">Second film layer (%)<span class="hint">Optional. Leave empty for one layer.</span></label>
+      <input id="vlt-film2" type="number" inputmode="decimal" min="1" max="100" placeholder="none"></div>
+    <div><label for="vlt-target">Legal limit to meet (%)<span class="hint">Optional. We work out the film you need.</span></label>
+      <input id="vlt-target" type="number" inputmode="decimal" min="1" max="100" value="35"></div>
+  </div>
+  <div class="calc-out"><div class="calc-pane" id="vlt-pane"></div><div class="big" id="vlt-out" aria-live="polite">26%</div>
+    <p><span id="vlt-txt">A tint meter on this window should read about 26% VLT.</span><br><strong id="vlt-need"></strong></p></div>
+</div>
+<div class="prose">
+<h2>Why film and glass multiply</h2>
+<p>Each layer passes a fraction of the light that reaches it. If the glass passes 75% and the film passes 35% of what is left, the total is 0.75 &times; 0.35 = 0.26. This is why a film can fail a roadside meter test even though its box shows a legal number.</p>
+<h2>Common combinations</h2>
+</div>
+<div class="table-scroll"><table><thead><tr><th>Film</th><th>On 80% glass</th><th>On 75% glass</th><th>On 70% glass</th><th>On 20% privacy glass</th></tr></thead><tbody>
+<tr><th><a href="/tint-percentages/5-percent-tint/">5%</a></th><td>4%</td><td>4%</td><td>4%</td><td>1%</td></tr><tr><th><a href="/tint-percentages/15-percent-tint/">15%</a></th><td>12%</td><td>11%</td><td>10%</td><td>3%</td></tr><tr><th><a href="/tint-percentages/20-percent-tint/">20%</a></th><td>16%</td><td>15%</td><td>14%</td><td>4%</td></tr><tr><th><a href="/tint-percentages/25-percent-tint/">25%</a></th><td>20%</td><td>19%</td><td>18%</td><td>5%</td></tr><tr><th><a href="/tint-percentages/30-percent-tint/">30%</a></th><td>24%</td><td>22%</td><td>21%</td><td>6%</td></tr><tr><th><a href="/tint-percentages/35-percent-tint/">35%</a></th><td>28%</td><td>26%</td><td>24%</td><td>7%</td></tr><tr><th><a href="/tint-percentages/50-percent-tint/">50%</a></th><td>40%</td><td>38%</td><td>35%</td><td>10%</td></tr><tr><th><a href="/tint-percentages/70-percent-tint/">70%</a></th><td>56%</td><td>52%</td><td>49%</td><td>14%</td></tr>
+</tbody></table></div>
+<div class="prose">
+<h2>Getting a real measurement</h2>
+<p>The calculator is exact arithmetic, but it depends on knowing your glass. Tint shops and many inspection stations have a tint meter and will measure a window in seconds. Meters carry a small tolerance, and some states allow a few points of variance, so avoid choosing a film that lands exactly on the limit.</p>
+</div>
+<p class="note"><strong>About tint laws.</strong> Legal limits differ by state and by window position, and they are measured through the film and the factory glass together. Our state-by-state pages are being checked against each state's own statute and will be published as each one is verified. Until then, confirm the limit with your state's motor vehicle agency or highway patrol.</p>
+<h2>Common questions</h2><div class="faq"><details><summary>How do you calculate combined VLT?</summary><p>Multiply the transmissions as decimals. A 35% film on 75% glass is 0.35 times 0.75, which is 0.2625, or about 26% VLT.</p></details><details><summary>What is the VLT of factory car glass?</summary><p>Ordinary factory side glass usually measures somewhere between 70 and 85% VLT. Factory privacy glass on the rear of SUVs and trucks is much darker, commonly around 15 to 25%. The only way to know your own glass is to measure it with a tint meter.</p></details><details><summary>What happens if I put tint over tint?</summary><p>The layers multiply as well. Two layers of 35% film give about 12% before the glass is counted. Stacking film can also cause distortion and is not recommended by most manufacturers.</p></details></div>
+<p class="updated">Last updated 12 December 2026</p>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="6" fill="#0B6E78"/><rect x="6" y="6" width="5" height="20" rx="1.5" fill="#fff" opacity=".92"/><rect x="13.5" y="6" width="5" height="20" rx="1.5" fill="#fff" opacity=".55"/><rect x="21" y="6" width="5" height="20" rx="1.5" fill="#fff" opacity=".22"/></svg><span>GlassFilm<span>Chart</span></span></a>
+        <p>Independent reference for window tint and glass film. We do not sell or install film.</p>
+      </div>
+      <div><h2>Car tint</h2><ul>
+        <li><a href="/tint-visualizer/">Tint visualiser</a></li>
+        <li><a href="/tint-percentages/">Tint percentage chart</a></li>
+        <li><a href="/vlt-calculator/">VLT calculator</a></li>
+        <li><a href="/window-tint-types/">Film types</a></li>
+      </ul></div>
+      <div><h2>Percentages</h2><ul><li><a href="/tint-percentages/5-percent-tint/">5% tint</a></li><li><a href="/tint-percentages/15-percent-tint/">15% tint</a></li><li><a href="/tint-percentages/20-percent-tint/">20% tint</a></li><li><a href="/tint-percentages/25-percent-tint/">25% tint</a></li><li><a href="/tint-percentages/30-percent-tint/">30% tint</a></li><li><a href="/tint-percentages/35-percent-tint/">35% tint</a></li><li><a href="/tint-percentages/50-percent-tint/">50% tint</a></li><li><a href="/tint-percentages/70-percent-tint/">70% tint</a></li></ul></div>
+      <div><h2>Home film</h2><ul><li><a href="/home-window-film/">All home film guides</a></li><li><a href="/privacy-window-film/">Privacy film</a></li><li><a href="/one-way-window-film/">One-way mirror film</a></li><li><a href="/frosted-window-film/">Frosted film</a></li><li><a href="/heat-blocking-window-film/">Heat-blocking film</a></li><li><a href="/uv-window-film/">UV film</a></li></ul></div>
+    </div>
+    <p class="foot-note">&copy; 2026 GlassFilmChart.
+      <a href="/about/">About</a> &middot; <a href="/contact/">Contact</a> &middot;
+      <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a><br>
+      Tint previews are illustrations. Laws change and differ by place, so confirm the rule for your vehicle or building before fitting film.</p>
+  </div>
+</footer>
+<script src="/js/vlt.js?v=1" defer></script>
+</body>
+</html>

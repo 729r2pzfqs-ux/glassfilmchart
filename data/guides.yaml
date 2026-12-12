@@ -1,0 +1,257 @@
+# Guide pages. Each section's html is trusted markup written by us.
+# group: car | home
+
+guides:
+  - slug: window-tint-types
+    group: car
+    nav: Film types
+    title: "Window Tint Types Compared: Dyed, Metalized, Carbon, Ceramic"
+    h1: "Window tint types compared"
+    desc: "Dyed film is cheapest, ceramic blocks the most heat without metal. Compare dyed, metalized, hybrid, carbon and ceramic tint by heat, fade and signal issues."
+    answer: "<strong>Ceramic film blocks the most heat for a given darkness and does not interfere with phone or GPS signals.</strong> Dyed film is the cheapest and fades soonest. Carbon sits between them. Darkness (the VLT percentage) is a separate choice: every type is sold from about 5% to 70%."
+    sections:
+      - h: The five film types at a glance
+        html: |
+          <div class="table-scroll"><table>
+          <thead><tr><th>Type</th><th>How it works</th><th>Heat rejection</th><th>Fading</th><th>Signal interference</th><th>Relative price</th></tr></thead>
+          <tbody>
+          <tr><th>Dyed</th><td>A dye layer absorbs light</td><td>Low</td><td>Fades and can turn purple over the years</td><td>None</td><td>Lowest</td></tr>
+          <tr><th>Metalized</th><td>Tiny metal particles reflect heat</td><td>Medium to high</td><td>Very stable</td><td>Can weaken phone, GPS, radio and toll-tag signals</td><td>Low to mid</td></tr>
+          <tr><th>Hybrid</th><td>Dye plus a thinner metal layer</td><td>Medium</td><td>Stable</td><td>Slight</td><td>Mid</td></tr>
+          <tr><th>Carbon</th><td>Carbon particles absorb infrared</td><td>Medium to high</td><td>Does not fade to purple</td><td>None</td><td>Mid to high</td></tr>
+          <tr><th>Ceramic</th><td>Nano-ceramic particles block infrared</td><td>Highest</td><td>Very stable</td><td>None</td><td>Highest</td></tr>
+          </tbody></table></div>
+          <p>These are general tendencies. Individual products vary, so compare the manufacturer's published figures for the exact film and shade you are quoted.</p>
+      - h: Darkness and heat rejection are different things
+        html: |
+          <p>The percentage on a tint film is its visible light transmission (VLT): how much visible light gets through. Heat is mostly carried by infrared light, which you cannot see. That is why a nearly clear 70% ceramic film can keep a car cooler than a 20% dyed film.</p>
+          <p>When you compare films for heat, look for <strong>TSER</strong> (total solar energy rejected). It covers visible light, infrared and UV together. An "IR rejection" figure on its own often describes only a narrow band of infrared and makes a film look better than it performs.</p>
+      - h: Which type should you choose?
+        html: |
+          <ul>
+          <li><strong>Lowest price, looks only:</strong> dyed. Expect to replace it sooner.</li>
+          <li><strong>Hot climate, long ownership:</strong> ceramic. The price gap is usually smaller than the gap in comfort.</li>
+          <li><strong>Good value middle ground:</strong> carbon.</li>
+          <li><strong>Cars with glass-mounted antennas or heavy toll-tag use:</strong> avoid metalized film.</li>
+          </ul>
+          <p>Nearly all quality automotive films, including clear ones, are rated to block about 99% of UV. UV protection is not a reason to go darker.</p>
+    faq:
+      - q: Is ceramic tint worth the extra money?
+        a: In a hot, sunny climate usually yes, because it rejects noticeably more heat at the same darkness and does not fade. In a mild climate, carbon film gives most of the benefit for less.
+      - q: Does darker tint block more heat?
+        a: Only within the same film line. A darker dyed film blocks more than a lighter dyed film, but a light ceramic film can beat a dark dyed one because it targets infrared rather than visible light.
+      - q: Why does old tint turn purple?
+        a: Cheap dyed films use dyes that break down unevenly in sunlight. The yellow dye fades first, leaving the purple-looking mix behind. Carbon and ceramic films do not rely on those dyes.
+
+  - slug: privacy-window-film
+    group: home
+    nav: Privacy film
+    title: "Privacy Window Film: Which Type Works Day and Night?"
+    h1: "Privacy window film for homes"
+    desc: "Only frosted, opaque and blackout films give privacy at night. Mirror film works by day only. Compare every home privacy window film type in one chart."
+    answer: "<strong>Only frosted, patterned and blackout films give privacy both day and night.</strong> One-way mirror film stops people seeing in during the day, but at night, with lights on inside, the effect reverses and people outside can see in."
+    sections:
+      - h: Privacy film types compared
+        html: |
+          <div class="table-scroll"><table>
+          <thead><tr><th>Film type</th><th>Privacy by day</th><th>Privacy at night (lights on)</th><th>Can you see out?</th><th>Daylight kept</th></tr></thead>
+          <tbody>
+          <tr><th><a href="/frosted-window-film/">Frosted</a></th><td>Yes</td><td>Yes (shadows may show close to the glass)</td><td>No</td><td>Most of it, diffused</td></tr>
+          <tr><th>Patterned / decorative</th><td>Mostly</td><td>Mostly, depends on the pattern</td><td>Partly</td><td>Most of it</td></tr>
+          <tr><th><a href="/one-way-window-film/">One-way mirror</a></th><td>Yes</td><td>No, it reverses</td><td>Yes by day</td><td>Low to medium</td></tr>
+          <tr><th>Dark tinted</th><td>Partly</td><td>No</td><td>Yes</td><td>Low</td></tr>
+          <tr><th>Blackout</th><td>Yes</td><td>Yes</td><td>No</td><td>None</td></tr>
+          <tr><th>Whiteout</th><td>Yes</td><td>Yes</td><td>No</td><td>Some, diffused</td></tr>
+          </tbody></table></div>
+      - h: Why "one-way at night" does not exist
+        html: |
+          <p>Every see-through film works on a light balance. Whichever side is brighter becomes the side that is hard to see into, because that side's reflection drowns out the dim view through the glass. During the day the outside is brighter, so the outside face looks like a mirror. After dark, with your lights on, your room is the bright side and the film shows your room to the street.</p>
+          <p>No film changes that. Products sold as "day and night privacy" are frosted or opaque films, which you cannot see out through either. If you need to see out by day and stay private at night, combine mirror film with curtains or blinds for the evening.</p>
+      - h: Choosing by room
+        html: |
+          <ul>
+          <li><strong>Bathroom:</strong> frosted or whiteout. Privacy must hold with the light on.</li>
+          <li><strong>Street-facing living room:</strong> one-way mirror film for daytime, plus curtains at night. Or frost only the lower half of the pane.</li>
+          <li><strong>Front door sidelights:</strong> frosted or patterned.</li>
+          <li><strong>Home office with screen glare:</strong> a neutral or mirror heat-control film handles privacy by day and glare at once.</li>
+          <li><strong>Garage and storage windows:</strong> blackout or whiteout.</li>
+          </ul>
+    faq:
+      - q: What window film lets you see out but not in at night?
+        a: None. At night, with lights on inside, any film you can see through can be seen through from outside. Only frosted, opaque or blackout films stay private at night, and they block the view both ways.
+      - q: Can I put privacy film on double-glazed windows?
+        a: Frosted and light decorative films are generally fine. Dark and highly absorbing films raise the glass temperature and can cause thermal stress cracks on some double-glazed or laminated units, so check the film maker's film-to-glass chart first.
+      - q: Is privacy film removable?
+        a: Static-cling film peels off and can be reused. Adhesive film is semi-permanent. It comes off with heat, soapy water and a scraper, and may leave adhesive to clean up.
+
+  - slug: one-way-window-film
+    group: home
+    nav: One-way mirror film
+    title: "One-Way Window Film: How It Works and Why It Fails at Night"
+    h1: "One-way mirror window film"
+    desc: "One-way window film works only while it is brighter outside than in. At night with lights on it reverses. See how to choose a shade and what to do after dark."
+    answer: "<strong>One-way mirror film works only when the outside is clearly brighter than the inside.</strong> In daylight, people outside see a mirror and you see out. At night with your lights on, it reverses: they see in, and you see your own reflection."
+    sections:
+      - h: How one-way film works
+        html: |
+          <p>The film has a thin reflective metal layer. It sends a large part of the light that hits it straight back and lets a smaller part through. Seen from the bright side, the strong reflection hides the weak image coming through from the dim side. Seen from the dim side, there is little reflection to compete, so you see through.</p>
+          <p>As a rule of thumb the bright side needs to be several times brighter than the dim side for the mirror effect to hold. A sunny day against a normally lit room passes easily. A grey winter afternoon with every lamp on may not.</p>
+      - h: Choosing a darkness
+        html: |
+          <div class="table-scroll"><table>
+          <thead><tr><th>Film VLT</th><th>Daytime privacy</th><th>Room brightness</th><th>Best for</th></tr></thead>
+          <tbody>
+          <tr><th>5%</th><td>Strongest mirror, holds in overcast weather</td><td>Room gets noticeably dark</td><td>Ground-floor windows right on a pavement, offices</td></tr>
+          <tr><th>15 to 20%</th><td>Strong in normal daylight</td><td>Dimmer but comfortable</td><td>Most homes; the usual choice</td></tr>
+          <tr><th>35%</th><td>Moderate, weak on dull days</td><td>Close to normal</td><td>Rooms where daylight matters more than privacy</td></tr>
+          </tbody></table></div>
+          <p>Mirror films also reject a lot of solar heat, so they double as <a href="/heat-blocking-window-film/">heat-control film</a>.</p>
+      - h: What to do at night
+        html: |
+          <ul>
+          <li>Close curtains or blinds once the lights go on. This is the only reliable answer.</li>
+          <li>Outdoor lighting aimed at the window helps a little, but rarely enough to restore privacy.</li>
+          <li>If night privacy matters more than the view, use <a href="/frosted-window-film/">frosted film</a> instead, on the whole pane or the lower part.</li>
+          </ul>
+      - h: Before you buy
+        html: |
+          <ul>
+          <li><strong>Glass type:</strong> reflective and dark films raise glass temperature. On double-glazed, laminated or wired glass, check the manufacturer's film-to-glass compatibility chart to avoid thermal stress cracks.</li>
+          <li><strong>Rules:</strong> some housing associations and conservation areas restrict mirrored glazing. Ask before fitting it to street-facing windows.</li>
+          <li><strong>Inside reflection:</strong> at night you will see a mirror from inside. Dual-reflective films have a less mirror-like inner face.</li>
+          </ul>
+    faq:
+      - q: Does one-way window film work at night?
+        a: No. Once it is darker outside than inside, the mirror effect moves to the inside face and people outside can see into a lit room. Use curtains, blinds or frosted film for night privacy.
+      - q: Can you see out through one-way film during the day?
+        a: Yes. The view is darker, similar to sunglasses, and slightly tinted, but clear.
+      - q: Will one-way film make my room dark?
+        a: A 5% film darkens a room a lot. A 15 to 20% film is the usual balance, and 35% keeps the room close to normal at the cost of weaker privacy.
+
+  - slug: frosted-window-film
+    group: home
+    nav: Frosted film
+    title: "Frosted Window Film: Privacy Day and Night, Light Kept"
+    h1: "Frosted window film"
+    desc: "Frosted window film blurs the view both ways, day and night, while letting most daylight in. See where it works best and how static cling compares to adhesive."
+    answer: "<strong>Frosted film gives privacy day and night, because it scatters light instead of relying on a brightness difference.</strong> Most daylight still comes through as a soft glow. The trade-off is that you cannot see out either."
+    sections:
+      - h: How private is it really?
+        html: |
+          <p>Frosted film turns everything behind it into a blur. Someone standing a step or more back from the glass is an indistinct shape. An object pressed against the glass, such as a hand, shows as a sharper outline. At night with the light on, people outside can see that the light is on and may see movement as a shadow, but not detail.</p>
+          <p>For a bathroom window right beside a shower, pick a dense frost or a whiteout film rather than a light etched-look film.</p>
+      - h: Static cling or adhesive?
+        html: |
+          <div class="table-scroll"><table>
+          <thead><tr><th></th><th>Static cling</th><th>Adhesive</th></tr></thead>
+          <tbody>
+          <tr><th>Fitting</th><td>Easy, repositionable, soapy water only</td><td>Harder, one chance to position</td></tr>
+          <tr><th>Removal</th><td>Peels off clean, reusable</td><td>Needs heat and scraping</td></tr>
+          <tr><th>Durability</th><td>Good indoors, can lift in steamy rooms or strong sun</td><td>Many years</td></tr>
+          <tr><th>Best for</th><td>Renters, short-term use, first attempt</td><td>Bathrooms, offices, permanent fits</td></tr>
+          </tbody></table></div>
+      - h: Good places to use it
+        html: |
+          <ul>
+          <li>Bathroom and toilet windows</li>
+          <li>Front door glass and sidelights</li>
+          <li>The lower half of street-facing windows, keeping a clear view of the sky above</li>
+          <li>Glass office partitions and meeting rooms</li>
+          <li>Shower screens (use a film rated for wet areas, applied to the dry side)</li>
+          </ul>
+    faq:
+      - q: Can you see through frosted window film at night?
+        a: Not in any detail. With a light on inside, people outside see a glow and vague shadows of anything close to the glass. Privacy is the same by night as by day.
+      - q: Does frosted film reduce light?
+        a: Slightly. Most frosted films pass the bulk of daylight but diffuse it, so the room stays bright without a direct view of the sun or sky.
+      - q: Does frosted film block heat or UV?
+        a: Many frosted films block most UV, but they are not heat-control films. For heat, use a solar control film.
+
+  - slug: heat-blocking-window-film
+    group: home
+    nav: Heat-blocking film
+    title: "Heat-Blocking Window Film: What Works and What to Check"
+    h1: "Heat-blocking window film"
+    desc: "Heat-blocking window film is rated by TSER and solar heat gain, not darkness. Compare reflective, ceramic and spectrally selective film and glass checks."
+    answer: "<strong>Judge heat-blocking film by its TSER or solar heat gain coefficient, not by how dark it is.</strong> Reflective films block the most heat for the money. Ceramic and spectrally selective films block a lot of heat while staying nearly clear."
+    sections:
+      - h: The numbers that matter
+        html: |
+          <div class="table-scroll"><table>
+          <thead><tr><th>Figure</th><th>What it tells you</th><th>Better is</th></tr></thead>
+          <tbody>
+          <tr><th>TSER</th><td>Share of total solar energy kept out (visible, infrared and UV together)</td><td>Higher</td></tr>
+          <tr><th>SHGC</th><td>Solar heat gain coefficient: share of solar heat that gets in. Roughly 1 minus TSER</td><td>Lower</td></tr>
+          <tr><th>VLT</th><td>Visible light let through. This is brightness, not heat</td><td>Your choice</td></tr>
+          <tr><th>IR rejection</th><td>Infrared blocked, often quoted for a narrow band only</td><td>Treat with caution</td></tr>
+          <tr><th>UV rejection</th><td>Ultraviolet blocked. About 99% for most quality films</td><td>Higher</td></tr>
+          </tbody></table></div>
+          <p>Compare films on TSER or SHGC measured on the same glass type. A headline such as "blocks 97% of infrared" says little about total heat.</p>
+      - h: Film types for heat
+        html: |
+          <ul>
+          <li><strong>Reflective (mirror) film:</strong> highest heat rejection per unit of cost. Changes the look of the building and darkens the room. Gives daytime privacy.</li>
+          <li><strong>Dual-reflective film:</strong> reflective outside, less mirror-like inside, so the night-time view out is better.</li>
+          <li><strong>Ceramic film:</strong> neutral appearance, good heat rejection, low reflection.</li>
+          <li><strong>Spectrally selective film:</strong> nearly clear, tuned to pass visible light and reject infrared. The choice for shopfronts, listed buildings and views you do not want to dim.</li>
+          <li><strong>Exterior film:</strong> applied outside so heat is stopped before it enters the glass. Useful on glass types that cannot take interior film, with a shorter service life.</li>
+          </ul>
+      - h: Check the glass before you buy
+        html: |
+          <p>Film that absorbs solar energy makes the glass hotter. If the centre of a pane heats up much more than its shaded edges, the glass can crack from thermal stress. The risk is higher with dark or highly absorbing film, double or triple glazing, laminated, wired or tinted glass, large panes, partial shading and panes with edge damage.</p>
+          <p>Film manufacturers publish a <strong>film-to-glass compatibility chart</strong> for each product that lists which glass types and sizes are approved. Ask the seller for it, and keep it: window makers may refuse a seal-failure claim on double glazing if an unapproved film was fitted.</p>
+      - h: Where film pays off most
+        html: |
+          <ul>
+          <li>West and south-facing windows (north-facing in the southern hemisphere) that take direct sun</li>
+          <li>Conservatories, roof windows and glazed doors</li>
+          <li>Rooms with air conditioning, where less solar gain means lower running cost</li>
+          </ul>
+          <p>In a cold climate remember the other side: solar control film also reduces free winter warmth from the sun. Low-emissivity films are designed to keep room heat in as well.</p>
+    faq:
+      - q: Does heat-blocking window film really work?
+        a: Yes. A good solar control film keeps a large share of the sun's heat out of the room, and the effect is easy to feel on sun-facing glass. How much depends on the film's TSER and on your glass.
+      - q: Does heat-blocking film have to be dark?
+        a: No. Spectrally selective and ceramic films block mainly infrared, which is invisible, so they can be almost clear.
+      - q: Can window film crack double glazing?
+        a: It can if the film is not approved for that glass. Dark, absorbing films raise the temperature of the pane. Always follow the manufacturer's film-to-glass chart.
+
+  - slug: uv-window-film
+    group: home
+    nav: UV film
+    title: "UV Window Film: What It Blocks and What Still Causes Fading"
+    h1: "UV-blocking window film"
+    desc: "Quality window film blocks about 99% of UV, even when clear. UV is only part of what fades furniture, though. See what film does and does not protect."
+    answer: "<strong>Most quality window films block about 99% of ultraviolet light, and a clear film does it as well as a dark one.</strong> Fading slows down a lot but does not stop, because visible light and heat also cause fading."
+    sections:
+      - h: What ordinary glass already blocks
+        html: |
+          <p>Sunlight reaching the ground contains UVA and UVB. Ordinary window glass absorbs nearly all UVB, the band most responsible for sunburn, but lets a large part of UVA through. UVA is the main UV contributor to fading and to long-term skin damage through windows.</p>
+          <p>Laminated glass, such as a car windscreen, has a plastic interlayer that blocks almost all UV. Car side windows and most home windows are not laminated, which is where film helps most.</p>
+      - h: What causes fading
+        html: |
+          <p>The window film industry commonly attributes fading roughly as follows. Treat it as a rule of thumb, since materials and dyes differ.</p>
+          <div class="table-scroll"><table>
+          <thead><tr><th>Cause</th><th>Approximate share</th><th>What reduces it</th></tr></thead>
+          <tbody>
+          <tr><th>Ultraviolet light</th><td>About 40%</td><td>Any quality film, including clear UV film</td></tr>
+          <tr><th>Visible light</th><td>About 25%</td><td>Tinted film with lower VLT, blinds</td></tr>
+          <tr><th>Solar heat</th><td>About 25%</td><td>Heat-control film with high TSER</td></tr>
+          <tr><th>Other (humidity, dye quality, indoor lighting)</th><td>About 10%</td><td>Not addressed by film</td></tr>
+          </tbody></table></div>
+          <p>So a clear UV film deals with the largest single cause, and a <a href="/heat-blocking-window-film/">solar control film</a> that also cuts visible light and heat protects more.</p>
+      - h: When a clear UV film is the right choice
+        html: |
+          <ul>
+          <li>You want to protect floors, artwork or furniture without changing how the windows look</li>
+          <li>Shopfront displays</li>
+          <li>Rented homes, using a removable static-cling UV film</li>
+          <li>People with sun-sensitive skin conditions who sit near windows (ask your doctor what level of protection you need)</li>
+          </ul>
+    faq:
+      - q: Does clear window film block UV?
+        a: Yes. UV absorbers are built into the film or its adhesive and do not depend on colour. Most quality clear films are rated at about 99% UV rejection.
+      - q: Will UV film stop my furniture fading?
+        a: It slows fading considerably but cannot stop it, because visible light and heat also fade materials. Films that also reduce light and heat protect more.
+      - q: Does window film wear out?
+        a: Yes, slowly. Interior architectural films commonly carry warranties of ten years or more. Exterior films have shorter lives because they face the weather.
