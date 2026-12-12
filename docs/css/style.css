@@ -189,3 +189,6 @@ td .dot::after { content: ""; position: absolute; inset: 0; background: #07090b;
 @media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+.inline-list { list-style: none; padding: 0; margin: 12px 0 24px; display: flex; flex-wrap: wrap; gap: 8px; }
+.inline-list a { display: inline-block; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); text-decoration: none; font-size: 15px; }
+.inline-list a:hover { border-color: var(--teal); }

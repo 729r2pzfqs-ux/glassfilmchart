@@ -1,0 +1,172 @@
+# State window tint laws. Every number here was read from the linked statute,
+# regulation or state agency page on the "checked" date. Do not add a state
+# without doing the same. Values are minimum VLT in percent, measured through
+# film and glass together. "any" = no darkness limit, "none" = no film allowed.
+checked: 2026-12-12
+states:
+  - slug: california
+    name: California
+    abbr: CA
+    front: 70
+    front_text: "Only clear, colourless film is allowed. The film must pass at least 88% of light, and the film and glass together at least 70%."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness, as long as the vehicle has outside mirrors on both sides that show 200 feet behind."
+    windshield: "A transparent strip at the top only. Its lower edge must sit at least 29 inches above the driver's seat, and it may not be red or amber."
+    reflect: "The statute sets no percentage. The windshield strip may not reflect more glare than bare glass."
+    tolerance: "None stated in the statute."
+    medical: "A letter from a physician or optometrist allows removable sun screening on the front side windows in daylight. A dermatologist's certificate allows clear UV film on any window."
+    extra: "The installer's or film maker's certificate must be kept in the vehicle for front side window film."
+    cite: "California Vehicle Code section 26708"
+    sources:
+      - {label: "California Vehicle Code section 26708 (California Legislative Information)", url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=26708"}
+      - {label: "Vehicle Code section 26708, the copy we read (California Public Law)", url: "https://california.public.law/codes/vehicle_code_section_26708"}
+  - slug: texas
+    name: Texas
+    abbr: TX
+    front: 25
+    front_text: "At least 25% light transmission, measured with the original glass."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness if the vehicle has an outside mirror on each side. Without both mirrors the rear window must also read 25% or more."
+    windshield: "Film only above the AS-1 line, or in the top 5 inches if there is no line. It must read 25% or more and may not be red, amber or blue. Clear UV film is allowed on the whole windshield."
+    reflect: "25% luminous reflectance or less on the windshield strip and front side windows."
+    tolerance: "None stated. A front side window that reads under 25% fails inspection."
+    medical: "A signed statement from a physician or optometrist allows darker front side windows. Keep it in the vehicle. Texas stopped issuing exemption certificates in 2019."
+    extra: "A compliance label goes on the driver's side window, in the rear bottom corner."
+    cite: "Texas Transportation Code section 547.613 and 37 Texas Administrative Code 21.3"
+    sources:
+      - {label: "Window Tinting Standards (Texas Department of Public Safety)", url: "https://www.dps.texas.gov/section/vehicle-inspection/window-tinting-standards"}
+  - slug: florida
+    name: Florida
+    abbr: FL
+    front: 28
+    front_text: "At least 28% light transmittance."
+    back: {car: 15, mpv: 6}
+    rear: {car: 15, mpv: 6}
+    rear_text: "At least 15% on cars and 6% on multipurpose passenger vehicles. A rear window you cannot see through requires mirrors on both sides."
+    windshield: "A transparent strip above the AS-1 line only."
+    reflect: "No more than 25% on front side windows and 35% on windows behind the driver."
+    tolerance: "Every percentage in the Florida sunscreening sections carries a tolerance of plus or minus 3 points."
+    medical: "The sections checked for this page do not set out a medical exemption. Ask Florida Highway Safety and Motor Vehicles."
+    extra: "The installer must fix a compliance label to the inside of the driver's door jamb."
+    cite: "Florida Statutes sections 316.2952 to 316.2955"
+    sources:
+      - {label: "Section 316.2952, windshields (Florida Senate)", url: "https://flsenate.gov/Laws/Statutes/2025/0316.2952"}
+      - {label: "Section 316.2953, front side windows (Florida Senate)", url: "https://flsenate.gov/Laws/Statutes/2025/0316.2953"}
+      - {label: "Section 316.2954, windows behind the driver (Florida Senate)", url: "https://flsenate.gov/Laws/Statutes/2025/0316.2954"}
+      - {label: "Section 316.2955, labels and tolerance (Florida Senate)", url: "https://m.flsenate.gov/Statutes/316.2955"}
+  - slug: new-york
+    name: New York
+    abbr: NY
+    front: 70
+    front_text: "At least 70% of light must pass. The windshield and front side windows cannot block more than 30%."
+    back: {car: 70, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness if the vehicle has outside mirrors on both sides that give a full, clear view behind. Without them the rear window must also pass 70%."
+    windshield: "The windshield must pass at least 70% of light."
+    reflect: "The DMV page gives no reflectance figure."
+    tolerance: "None stated."
+    medical: "The DMV grants exemptions for listed conditions such as albinism, lupus and porphyria. Apply with form MV-80W."
+    extra: "Window tint has been checked at the annual safety inspection since 1 January 2017. Rear side windows must pass 70% on vehicles labelled Passenger Car on the driver's door label: sedans, coupes, hatchbacks, wagons and convertibles."
+    cite: "New York Vehicle and Traffic Law section 375 (12-a)"
+    sources:
+      - {label: "Tinted windows (New York DMV)", url: "https://dmv.ny.gov/registration/tinted-windows"}
+  - slug: pennsylvania
+    name: Pennsylvania
+    abbr: PA
+    front: 70
+    front_text: "At least 70% light transmittance. Film that stops a person seeing into the vehicle is prohibited."
+    back: {car: 70, mpv: any}
+    rear: {car: 70, mpv: any}
+    rear_text: "At least 70% on passenger cars from model year 1998. No requirement on trucks and multipurpose passenger vehicles. A screened rear window requires mirrors on both sides."
+    windshield: "At least 70%. A transparent strip is allowed in the top 3 inches, outside the AS-1 area."
+    reflect: "The regulation sets no percentage."
+    tolerance: "The table of acceptable levels allows plus or minus 3 points."
+    medical: "PennDOT can issue a certificate of exemption under 67 Pa. Code 175.265."
+    extra: "Passenger cars older than 1998 follow a separate rear window standard (VESC-20)."
+    cite: "67 Pennsylvania Code sections 175.67 and 175.263, Table X"
+    sources:
+      - {label: "67 Pa. Code 175.263, sun screening location (Cornell Legal Information Institute)", url: "https://law.cornell.edu/regulations/pennsylvania/67-Pa-Code-SS-175-263"}
+      - {label: "67 Pa. Code chapter 175, Table X, acceptable light transmittance levels (Justia)", url: "https://regulations.justia.com/states/pennsylvania/title-67/part-i/subpart-a/article-vii/chapter-175/subchapter-o/table-x"}
+  - slug: illinois
+    name: Illinois
+    abbr: IL
+    front: 35
+    front_text: "Non-reflective film of at least 35% if no window behind the driver is darker than 35%. If a rear window is darker (down to 30%), or the rear glass is factory tinted, the front side windows must be at least 50%."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "The statute sets no percentage for windows behind the driver, but their darkness decides how dark the front side windows may be. A treated rear window requires mirrors on both sides."
+    windshield: "Non-reflective film in the top 6 inches only."
+    reflect: "Film must be non-reflective."
+    tolerance: "A 5 point variance applies when police meter the front side windows."
+    medical: "Owners with a condition such as lupus or albinism can get distinctive plates or a sticker with a physician's certified statement, renewed every 4 years."
+    extra: "A first offence is a petty offence with a fine of 50 to 500 dollars, and the film has to be removed."
+    cite: "625 Illinois Compiled Statutes 5/12-503"
+    sources:
+      - {label: "625 ILCS 5/12-503 (Illinois General Assembly)", url: "https://ilga.gov/legislation/ilcs/documents/062500050K12-503.htm"}
+  - slug: ohio
+    name: Ohio
+    abbr: OH
+    front: 50
+    front_text: "At least 50% light transmittance. Red and yellow film are banned."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness. If the rear window reads under 50%, the vehicle needs outside mirrors on both sides."
+    windshield: "At least 70% on the windshield itself. A strip above the AS-1 line or in the top 5 inches, whichever is higher, is not regulated."
+    reflect: "Reflectorised film is not permitted on any window."
+    tolerance: "The rule states the limits as plus or minus 3 points."
+    medical: "The rule checked for this page does not set out a medical exemption."
+    extra: "Film must carry a legible label with the maker's name and its light transmission, in the lower left corner of the window."
+    cite: "Ohio Administrative Code rule 4501-41-03"
+    sources:
+      - {label: "Rule 4501-41-03, specifications (Ohio Laws and Administrative Rules)", url: "https://codes.ohio.gov/ohio-administrative-code/rule-4501-41-03"}
+  - slug: georgia
+    name: Georgia
+    abbr: GA
+    front: 32
+    front_text: "Light transmission may not be reduced below 32%."
+    back: {car: 32, mpv: any}
+    rear: {car: 32, mpv: any}
+    rear_text: "At least 32% on cars. Windows behind the driver on multipurpose passenger vehicles are exempt."
+    windshield: "No film that reduces light transmission, except a transparent strip in the top 6 inches that is not red or amber."
+    reflect: "Film may not raise reflectance above 20%."
+    tolerance: "The statute states the limit as 32%, plus or minus 3 points."
+    medical: "The Department of Public Safety can issue a permit for darker tint with written support from a physician or optometrist."
+    extra: "A violation is a misdemeanor, and the law applies to out-of-state vehicles too. Compliance labels are no longer required."
+    cite: "Official Code of Georgia section 40-8-73.1"
+    sources:
+      - {label: "Georgia's window tint law (Georgia Department of Public Safety)", url: "https://dps.georgia.gov/node/127"}
+      - {label: "O.C.G.A. 40-8-73.1 (Justia)", url: "https://law.justia.com/codes/georgia/title-40/chapter-8/article-1/part-4/section-40-8-73-1"}
+  - slug: north-carolina
+    name: North Carolina
+    abbr: NC
+    front: 35
+    front_text: "At least 35% total light transmission."
+    back: {car: 35, mpv: any}
+    rear: {car: 35, mpv: any}
+    rear_text: "At least 35% on cars. Windows behind the driver on multipurpose vehicles, including minivans and pickups, are exempt."
+    windshield: "A strip at the top only, no lower than 5 inches or the AS-1 line, whichever is longer. Clear UV film is allowed."
+    reflect: "20% or less. Film must be non-reflective and may not be red, yellow or amber."
+    tolerance: "A reading above 32% on an approved meter is conclusively presumed to comply."
+    medical: "The DMV Medical Evaluation Program issues permits for people who are photosensitive to visible light, valid for up to 5 years."
+    extra: "The driver must lower the window when an officer approaches a vehicle with tinted windows. Removing illegal tint within 15 days is a defence."
+    cite: "North Carolina General Statutes section 20-127"
+    sources:
+      - {label: "G.S. 20-127 (North Carolina General Assembly)", url: "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-127.html"}
+  - slug: michigan
+    name: Michigan
+    abbr: MI
+    front: none
+    front_text: "No film is allowed, apart from a strip along the top 4 inches of the front side windows."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness with non-reflective film. If the view to the rear is obstructed the vehicle needs mirrors on both sides."
+    windshield: "A tinted strip in the top 4 inches or down to the shade band, whichever is higher. Nothing below it."
+    reflect: "Film behind the driver must have a total solar reflectance under 35%. Silver and gold reflective films are banned."
+    tolerance: "The statute contains no light transmission percentages, so there is nothing to apply a tolerance to."
+    medical: "A letter signed by a physician or optometrist allows special window treatment for a light-sensitive person. Carry it in the vehicle."
+    extra: "Michigan is unusual in setting no percentage at all. Front side film is simply not allowed below the top 4 inches."
+    cite: "Michigan Compiled Laws section 257.709"
+    sources:
+      - {label: "MCL 257.709 (Michigan Legislature)", url: "https://capitol.legislature.mi.gov/documents/mcl/pdf/MCL-257-709.pdf"}
