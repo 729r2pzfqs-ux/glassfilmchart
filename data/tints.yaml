@@ -1,0 +1,104 @@
+# One entry per tint percentage page.
+# pct is the film's VLT (visible light transmission). Descriptions here are
+# qualitative; no state law figures live in this file (those arrive with the
+# verified state pages).
+
+bands:
+  - max: 9
+    name: Limo tint
+    privacy: Nobody can see in, day or night.
+    night: Very hard to see out at night. Reversing often means rolling a window down.
+  - max: 19
+    name: Very dark
+    privacy: Only vague shapes show in bright daylight.
+    night: Clearly harder to see out at night, mirrors and side windows most of all.
+  - max: 29
+    name: Dark
+    privacy: Hard to see in from a few steps away. Silhouettes show up close.
+    night: Noticeably dimmer on unlit roads. Fine under street lighting for most drivers.
+  - max: 39
+    name: Medium
+    privacy: People can tell someone is inside but not make out details.
+    night: A small loss at night that most drivers stop noticing.
+  - max: 59
+    name: Light
+    privacy: The interior stays visible. Glare is softened.
+    night: Little effect at night.
+  - max: 100
+    name: Nearly clear
+    privacy: No real privacy. This is for heat and UV, not looks.
+    night: Practically no effect at night.
+
+tints:
+  - pct: 5
+    nick: limo tint
+    desc: "5% tint lets 5% of visible light through and blocks 95%. It is limo tint: you cannot see in at all, and seeing out at night is hard. See how it looks."
+    answer: "<strong>5% tint lets only 5% of visible light through the film.</strong> It is the darkest tint commonly sold, usually called limo tint. From outside the glass looks black in any light, and from inside the world looks like dusk at midday."
+    look: "On the car, 5% reads as solid black glass. You cannot tell whether anyone is inside even with your face near the window. Paint colour stops mattering: on a white car the contrast is stark, on a black car the glass and body merge into one surface."
+    inside: "In daylight the view out is dim but usable, like wearing very dark sunglasses. At night it is a different story. Unlit kerbs, pedestrians in dark clothing and cyclists without lights can disappear in the side windows and mirrors. Many owners lower the windows to park or reverse."
+    uses: "Rear windows of limousines, vans and SUVs where the owner wants full privacy for passengers or cargo, and show cars. It is rarely a sensible choice for the two front side windows of a car that is driven at night."
+    legal: "5% is far darker than the front side window limits states normally set, so on front windows expect it to be illegal almost everywhere without a medical exemption. Rear side and back windows are treated more leniently in many states, which is where 5% is usually fitted."
+    vs: [15, 20]
+  - pct: 15
+    nick: very dark tint
+    desc: "15% tint lets 15% of light through and blocks 85%. It gives near-total daytime privacy with a little more night visibility than limo tint. See it here."
+    answer: "<strong>15% tint lets 15% of visible light through and blocks 85%.</strong> It looks almost as dark as limo tint from the outside, but you get about three times as much light inside, which matters after dark."
+    look: "From a few steps away 15% looks black. Up close in direct sun you may make out the outline of a headrest or a person, but no detail. It is close to the factory privacy glass on the rear of many SUVs and pickups."
+    inside: "Daytime vision is comfortable. At night the side windows are clearly dimmer than bare glass, and backing out of an unlit driveway takes care. It is a real step easier than 5%, though."
+    uses: "A common choice for rear doors and the back window when the aim is privacy, and for matching new film on front doors to dark factory glass at the rear where the law allows it."
+    legal: "15% is darker than the front side window limit in most states. Rear windows are often allowed to be darker than the fronts, so check the limit for each window position separately."
+    vs: [5, 20]
+  - pct: 20
+    nick: dark tint
+    desc: "20% tint lets 20% of light through and blocks 80%. It hides the interior from a few steps away and is similar to SUV factory privacy glass. See how it looks."
+    answer: "<strong>20% tint lets 20% of visible light through and blocks 80%.</strong> It is the classic dark look: the interior is hidden from a few steps away, and it sits in the same range as the factory privacy glass on most SUVs and trucks."
+    look: "The glass looks dark charcoal rather than pure black. In bright sun someone standing right at the window can see that a person is inside. From across a car park they cannot."
+    inside: "By day you stop noticing it within minutes. At night, lit streets are fine for most drivers, but on dark rural roads the side windows and mirrors lose detail. Drivers who already find night driving tiring usually prefer 30% or 35%."
+    uses: "Rear windows on sedans to get the SUV look, front doors on trucks to match factory rear glass, and anyone who wants strong privacy without the night-time penalty of 5%."
+    legal: "A handful of states allow front side windows around this level, but most set a lighter limit. Remember that the legal number is measured through the film and the glass together, which reads a few points darker than the film alone."
+    vs: [15, 35]
+  - pct: 25
+    nick: dark-medium tint
+    desc: "25% tint lets a quarter of visible light through and blocks 75%. It sits between the dark 20% look and the medium 35% look. Preview it on a car here."
+    answer: "<strong>25% tint lets 25% of visible light through and blocks 75%.</strong> It is a compromise shade: nearly as private as 20% in daylight, with a little more light at night."
+    look: "Side by side, most people struggle to tell 25% from 20% on a parked car. The difference shows when the sun is behind the car and light passes through both sides: 25% lets a bit more of the interior show."
+    inside: "Very close to 20% in daytime. At night it gives back a small but useful amount of detail in the mirrors."
+    uses: "Mostly chosen for a legal reason: where a state limit sits in the mid twenties, a 25% film is not automatically safe, because factory glass darkens the final reading. It is also picked to blend with lighter factory privacy glass."
+    legal: "Film plus glass reads darker than the film alone. A 25% film on typical factory glass measures closer to 19 or 20%, so it can fail a 24 or 25% limit. Use the VLT calculator before buying."
+    vs: [20, 35]
+  - pct: 30
+    nick: medium tint
+    desc: "30% tint lets 30% of visible light through and blocks 70%. It gives a clearly tinted look with moderate privacy and easy night driving. Preview it here."
+    answer: "<strong>30% tint lets 30% of visible light through and blocks 70%.</strong> The car looks clearly tinted, people can see that someone is inside, and night driving is only mildly affected."
+    look: "A smoked look rather than a blacked-out one. In shade the glass looks dark. In direct sun you can see shapes and movement inside."
+    inside: "Comfortable in all daytime conditions and good at cutting glare. At night the loss is small."
+    uses: "Front doors where the local limit is around 30 to 35% measured, and all-round use on daily drivers whose owners want the look without attention."
+    legal: "Where the limit is 35%, a 30% film will normally fail, and even a 35% film can fail once factory glass is counted. Where the limit is 30% or lower it may pass. Measure, do not guess."
+    vs: [20, 35]
+  - pct: 35
+    nick: medium tint
+    desc: "35% tint lets 35% of visible light through and blocks 65%. It is the most popular legal-looking shade: tinted but not blacked out. See how it looks here."
+    answer: "<strong>35% tint lets 35% of visible light through and blocks 65%.</strong> It is the most popular all-round shade because it looks properly tinted while keeping the view out close to normal, and many states set their front window limit near this number."
+    look: "Clearly darker than bare glass, with a clean smoked appearance. Passers-by can see there is a driver but not much more, unless the sun is shining straight in."
+    inside: "Most people say the view out looks like a slightly overcast day. Night driving is barely affected for most drivers."
+    uses: "Front and rear on daily drivers, family cars, and anyone who wants heat and glare control with a tidy look. With a ceramic film at 35% the heat rejection can match much darker dyed films."
+    legal: "35% is a common front side window limit, but the limit applies to film and glass combined. A 35% film on 75% factory glass measures about 26%. To truly meet a 35% limit you usually need a film of about 50%."
+    vs: [20, 50]
+  - pct: 50
+    nick: light tint
+    desc: "50% tint lets half of visible light through. It adds a light smoke, cuts glare and heat, and is hard to tell from factory glass at a glance. See it here."
+    answer: "<strong>50% tint lets half of the visible light through.</strong> It adds a light smoke to the glass, takes the edge off glare, and with a good ceramic film still blocks a large share of the sun's heat."
+    look: "Subtle. Next to an untinted car the glass looks a touch darker and richer. On its own, many people would not notice the car is tinted. The interior remains visible."
+    inside: "Daytime glare is reduced without any feeling of darkness. Night vision is essentially unchanged."
+    uses: "Front doors in states with limits around 35% measured, drivers who want heat rejection without the tinted look, and windscreen sun strips. Also popular with people who drive a lot at night."
+    legal: "A 50% film on typical 75% factory glass measures about 37 or 38%, which is why installers reach for it when the legal limit is 35%."
+    vs: [35, 70]
+  - pct: 70
+    nick: nearly clear tint
+    desc: "70% tint lets 70% of visible light through and looks almost clear. It is used for heat and UV protection rather than privacy. Compare it with darker tint."
+    answer: "<strong>70% tint lets 70% of visible light through and looks almost clear.</strong> People fit it for heat and UV protection, not for privacy. A ceramic 70% film can block more heat than a cheap dark dyed film."
+    look: "You have to look closely to see it. The glass may pick up a faint neutral or slightly cool tone, and reflections look a little deeper. Nobody will think the car is tinted."
+    inside: "No visible change by day or night for most people."
+    uses: "Front side windows in strict states, windscreens where a clear film is permitted, and leased or company cars where the look must not change."
+    legal: "US federal standard FMVSS 205 requires at least 70% light transmission in the glass areas needed for driving visibility when the car is built, and the strictest states apply a similar 70% figure to aftermarket film. Because factory glass is rarely clearer than about 80%, even a 70% film can measure in the mid fifties, so in the strictest states only films of roughly 80 to 90% pass."
+    vs: [50, 35]
