@@ -29,7 +29,7 @@ SITE = "https://glassfilmchart.com"
 SITE_NAME = "GlassFilmChart"
 DOMAIN = "glassfilmchart.com"
 EMAIL = "info@glassfilmchart.com"
-CSS_V = "1"
+CSS_V = "2"
 
 # Analytics and ads stay off until the IDs exist. With GA_ID set, the consent
 # block is emitted first in <head>, before any Google tag (see head()).
@@ -60,6 +60,9 @@ def load(name):
 
 TINTS = load("tints.yaml")
 GUIDES = load("guides.yaml")["guides"]
+LAWS = load("states.yaml")
+STATES = LAWS["states"]
+LAW_CHECKED = LAWS["checked"].strftime("%-d %B %Y")
 BANDS = TINTS["bands"]
 TINT_LIST = TINTS["tints"]
 PCTS = [t["pct"] for t in TINT_LIST]
@@ -101,6 +104,7 @@ LOGO = (
 NAV = [
     ("/tint-visualizer/", "Tint visualiser"),
     ("/tint-percentages/", "Tint percentages"),
+    ("/tint-laws/", "Tint laws"),
     ("/vlt-calculator/", "VLT calculator"),
     ("/window-tint-types/", "Film types"),
     ("/home-window-film/", "Home film"),
@@ -437,9 +441,9 @@ def chart_table():
 
 LAW_NOTE = ('<p class="note"><strong>About tint laws.</strong> Legal limits differ by state and by '
             'window position, and they are measured through the film and the factory glass together. '
-            'Our state-by-state pages are being checked against each state\'s own statute and will be '
-            'published as each one is verified. Until then, confirm the limit with your state\'s '
-            'motor vehicle agency or highway patrol.</p>')
+            'See <a href="/tint-laws/">tint laws by state</a> for the states we have checked against '
+            'their own statute so far. For any other state, confirm the limit with its motor vehicle '
+            'agency or highway patrol.</p>')
 
 
 # --------------------------------------------------------------------------
@@ -468,6 +472,7 @@ def build_home():
 <h2>Tools and guides for cars</h2>
 <ul class="cards">
 <li><a class="card" href="/tint-visualizer/"><b>Tint visualiser</b><span>Full-size preview from 5% to 90%, three viewpoints, film tones and paint colours.</span></a></li>
+<li><a class="card" href="/tint-laws/"><b>Tint laws by state</b><span>Legal limits by window, checked against each state's own statute, with an is-my-tint-legal checker.</span></a></li>
 <li><a class="card" href="/vlt-calculator/"><b>VLT calculator</b><span>Combine factory glass and film, or find the film that meets a legal limit.</span></a></li>
 <li><a class="card" href="/window-tint-types/"><b>Film types compared</b><span>Dyed, metalized, carbon and ceramic: heat, fading and signal problems.</span></a></li>
 <li><a class="card" href="/tint-percentages/"><b>Tint percentage chart</b><span>Every common shade side by side with privacy and night-driving notes.</span></a></li>
@@ -715,6 +720,173 @@ def build_home_hub():
          body, [cld])
 
 
+# --------------------------------------------------------------------------
+# State tint laws (data/states.yaml, each state verified against its source)
+# --------------------------------------------------------------------------
+
+def lim(v):
+    if v == "any":
+        return "Any darkness"
+    if v == "none":
+        return "No film"
+    return f"{v}% or lighter"
+
+
+def lim_short(v):
+    return {"any": "any", "none": "no film"}.get(v, f"{v}%")
+
+
+def law_checker(pre=None):
+    opts = "".join(
+        f'<option value="{s["abbr"]}"{" selected" if s["abbr"] == pre else ""}>{esc(s["name"])}</option>'
+        for s in STATES)
+    data = {s["abbr"]: {"n": s["name"], "f": s["front"], "b": s["back"], "r": s["rear"],
+                        "u": f'/tint-laws/{s["slug"]}/'} for s in STATES}
+    return f"""<div class="calc" id="law-check" data-laws='{json.dumps(data, separators=(",", ":"))}'>
+  <div class="calc-grid">
+    <div><label for="lc-state">State</label><select id="lc-state">{opts}</select></div>
+    <div><label for="lc-veh">Vehicle<span class="hint">SUVs, pickups and vans are usually multipurpose vehicles.</span></label>
+      <select id="lc-veh"><option value="car">Car (sedan, coupe, hatchback, wagon)</option><option value="mpv">SUV, pickup, van or minivan</option></select></div>
+    <div><label for="lc-win">Window</label>
+      <select id="lc-win"><option value="f">Front side windows</option><option value="b">Rear side windows</option><option value="r">Rear window</option></select></div>
+    <div><label for="lc-vlt">Your tint (% VLT)<span class="hint">The meter reading through film and glass.</span></label>
+      <input id="lc-vlt" type="number" inputmode="decimal" min="1" max="100" value="20"></div>
+  </div>
+  <div class="calc-out"><div class="big" id="lc-out" aria-live="polite"></div>
+    <p><span id="lc-txt">Choose a state, vehicle and window to compare your tint with the limit.</span></p></div>
+</div>"""
+
+
+def law_table(rows):
+    body = "".join(
+        f'<tr><th><a href="/tint-laws/{s["slug"]}/">{esc(s["name"])}</a></th>'
+        f'<td>{lim_short(s["front"])}</td><td>{lim_short(s["back"]["car"])}</td>'
+        f'<td>{lim_short(s["rear"]["car"])}</td><td>{lim_short(s["back"]["mpv"])}</td></tr>'
+        for s in rows)
+    return ('<div class="table-scroll"><table><thead><tr><th>State</th><th>Front sides</th>'
+            '<th>Rear sides, car</th><th>Rear window, car</th><th>Behind driver, SUV or truck</th>'
+            f'</tr></thead><tbody>{body}</tbody></table></div>')
+
+
+def build_laws():
+    n = len(STATES)
+    c, cld = crumbs([(None, "Tint laws by state")])
+    faq = [
+        {"q": "What does the percentage in a tint law mean?",
+         "a": "It is the minimum visible light transmission (VLT) the window must have, measured through the film and the factory glass together. A 35% limit means at least 35% of light must pass, so a lower number is darker and fails."},
+        {"q": "Why are SUVs and trucks treated differently?",
+         "a": "Many states exempt the windows behind the driver on multipurpose passenger vehicles, a federal class that covers most SUVs, pickups and vans. The class is printed on the label inside the driver's door."},
+        {"q": "Does my home state's law apply when I drive in another state?",
+         "a": "Not reliably. Some states, such as North Carolina, accept a vehicle that meets the rules of the state where it is registered. Others, such as Georgia, apply their limit to visiting vehicles as well."},
+    ]
+    fq, fld = faq_block(faq)
+    body = f"""{c}
+<h1>Window tint laws by state</h1>
+<p class="answer"><strong>Every state sets its own tint limit, from no front film at all to 25% VLT.</strong> The table shows the minimum VLT for each window. We publish a state only after reading its own statute or agency page, so the list grows as each one is checked.</p>
+<h2>Is my tint legal?</h2>
+{law_checker()}
+<h2>Legal tint limits, {n} states checked so far</h2>
+{law_table(STATES)}
+<p class="updated">Numbers are minimum VLT. "any" means no darkness limit, usually with a requirement for mirrors on both sides. Checked against each state's source on {LAW_CHECKED}.</p>
+<div class="prose">
+<h2>How to read a tint law</h2>
+<p>Limits are set per window: windshield, front side windows, rear side windows and rear window. The front side windows nearly always have the strictest rule, because officers and other drivers need to see the driver. The number is what a tint meter reads on the finished window, which is lower than the number on the film box. Use the <a href="/vlt-calculator/">VLT calculator</a> to work out your real figure, and the <a href="/tint-visualizer/">tint visualiser</a> to see how dark each limit looks.</p>
+<h2>What we check, and what we do not</h2>
+<p>Each state page links the statute, regulation or agency page its numbers came from and the date we read it. Laws change, officers have discretion, and this is general information, not legal advice. If a ticket or an inspection depends on it, read the linked source or ask the state agency.</p>
+</div>
+{fq}
+<p class="updated">Last updated {UPDATED}</p>"""
+    page("/tint-laws/", "Window Tint Laws by State: Legal Limits Chart and Checker",
+         f"Legal window tint limits by state in one chart, with an is-my-tint-legal checker. {n} states checked against their own statutes so far, each with its source.",
+         body, [cld, fld], scripts=["laws.js"])
+
+    for s in STATES:
+        name, front = s["name"], s["front"]
+        c, cld = crumbs([("/tint-laws/", "Tint laws"), (None, name)])
+        if front == "none":
+            lead = (f"<strong>{name} does not allow film on the front side windows.</strong> "
+                    f"Windows behind the driver can be any darkness.")
+            dshort = "no film on the front side windows"
+        else:
+            same = s["back"]["car"] == front
+            lead = (f"<strong>The legal tint limit in {name} is {front}% VLT on the front side windows.</strong> "
+                    + ("The same limit applies to the rear side windows of a car."
+                       if same else
+                       f"Rear side windows on a car: {lim(s['back']['car']).lower()}."))
+            dshort = f"{front}% VLT on the front side windows"
+        rows = [
+            ("Windshield", s["windshield"], s["windshield"]),
+            ("Front side windows", s["front_text"], s["front_text"]),
+            ("Rear side windows", lim(s["back"]["car"]), lim(s["back"]["mpv"])),
+            ("Rear window", lim(s["rear"]["car"]), lim(s["rear"]["mpv"])),
+        ]
+        trs = "".join(
+            (f'<tr><th>{w}</th><td colspan="2">{esc(a)}</td></tr>' if a == b else
+             f'<tr><th>{w}</th><td>{esc(a)}</td><td>{esc(b)}</td></tr>') for w, a, b in rows)
+        nums = [v for v in (front, s["back"]["car"]) if isinstance(v, int)]
+        see = ""
+        if nums:
+            links = ", ".join(
+                f'<a href="{tint_url(min(PCTS, key=lambda p: abs(p - v)))}">{min(PCTS, key=lambda p: abs(p - v))}% tint</a>'
+                for v in dict.fromkeys(nums))
+            see = f"<p>To see how dark the limit looks from outside and from the driver's seat, open {links}.</p>"
+        srcs = "".join(f'<li><a href="{x["url"]}" rel="noopener">{esc(x["label"])}</a></li>' for x in s["sources"])
+        faq = [
+            {"q": f"What is the darkest legal tint in {name}?",
+             "a": (f"On the front side windows, none: {s['front_text']}" if front == "none"
+                   else f"On the front side windows the limit is {front}% VLT. {s['front_text']}")
+                  + f" Rear side windows on a car: {lim(s['back']['car']).lower()}."},
+            {"q": f"Is 20% tint legal in {name}?",
+             "a": ("Not on the front side windows. " if front == "none" or front > 20 else "Yes on the front side windows. ")
+                  + ("On the rear side windows of a car it is legal."
+                     if s["back"]["car"] == "any" or (isinstance(s["back"]["car"], int) and s["back"]["car"] <= 20)
+                     else "It is also too dark for the rear side windows of a car.")
+                  + (" Behind the driver on an SUV, pickup or van it is legal."
+                     if s["back"]["mpv"] == "any" or (isinstance(s["back"]["mpv"], int) and s["back"]["mpv"] <= 20)
+                     else " It is too dark behind the driver on an SUV, pickup or van as well.")},
+            {"q": f"Is there a medical exemption for window tint in {name}?", "a": s["medical"]},
+        ]
+        fq, fld = faq_block(faq)
+        others = "".join(f'<li><a href="/tint-laws/{o["slug"]}/">{esc(o["name"])}</a></li>'
+                         for o in STATES if o is not s)
+        body = f"""{c}
+<h1>{name} window tint law</h1>
+<p class="answer">{lead} Checked against the state's own source on {LAW_CHECKED}.</p>
+<div class="table-scroll"><table><thead><tr><th>Window</th><th>Car</th><th>SUV, pickup or van</th></tr></thead><tbody>
+{trs}
+</tbody></table></div>
+<p class="updated">Percentages are minimum VLT through film and glass together. A lower number is darker.</p>
+<div class="prose">
+<h2>Rear window</h2>
+<p>{esc(s["rear_text"])}</p>
+<h2>Reflective and coloured film</h2>
+<p>{esc(s["reflect"])}</p>
+<h2>Tolerance when the window is metered</h2>
+<p>{esc(s["tolerance"])} Because factory glass already blocks some light, a film printed with the legal number will usually read below it. The <a href="/vlt-calculator/">VLT calculator</a> shows the film you need to stay legal.</p>
+<h2>Medical exemption</h2>
+<p>{esc(s["medical"])}</p>
+<h2>Also worth knowing</h2>
+<p>{esc(s["extra"])}</p>
+{see}
+</div>
+<h2>Check your tint in {name}</h2>
+{law_checker(s["abbr"])}
+<div class="prose">
+<h2>Source</h2>
+<p>The numbers on this page come from {esc(s["cite"])}, read on {LAW_CHECKED}:</p>
+<ul>{srcs}</ul>
+<p>This page is general information, not legal advice. Laws change, so read the linked source if a ticket or inspection depends on it.</p>
+</div>
+{fq}
+<h2>Other states</h2>
+<ul class="inline-list">{others}</ul>
+<p class="updated">Last updated {UPDATED}</p>"""
+        desc = (f"{name} tint law: {dshort}, rear sides {lim_short(s['back']['car'])} on cars. "
+                f"Limits by window for cars and SUVs, checked against the state's own source.")
+        page(f"/tint-laws/{s['slug']}/", f"{name} Window Tint Law: Legal Tint Percentages by Window",
+             desc, body, [cld, fld], scripts=["laws.js"])
+
+
 def email_link():
     return f'<!--email_off--><a href="mailto:{EMAIL}">{EMAIL}</a><!--/email_off-->'
 
@@ -842,6 +1014,7 @@ def main():
     build_percent_hub()
     build_percent_pages()
     build_calc()
+    build_laws()
     build_guides()
     build_home_hub()
     build_static_pages()
