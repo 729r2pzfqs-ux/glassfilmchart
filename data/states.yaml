@@ -476,3 +476,132 @@ states:
     cite: "Nevada Revised Statutes 484D.440"
     sources:
       - {label: "NRS 484D.440 (Nevada Public Law)", url: "https://nevada.public.law/statutes/nrs_484d.440"}
+  - slug: iowa
+    name: Iowa
+    abbr: IA
+    front: 70
+    front_text: "At least 70% light transmittance. Anything darker counts as excessively dark."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "The 70% standard covers only the windshield, front side windows and front side wings. The rule does not address windows behind the driver."
+    windshield: "At least 70% light transmittance."
+    reflect: "The rule treats glass below the 70% standard as excessively dark or reflective and gives no separate reflectance figure."
+    tolerance: "None stated in the rule."
+    medical: "Iowa has granted no new medical exemptions since 4 July 2012. Vehicles fitted before that date with 35% to 69% film may keep it while they carry the person named on the original certificate."
+    extra: "The 70% figure comes from an Iowa Department of Transportation rule that implements the statute."
+    cite: "Iowa Code section 321.438 and Iowa Administrative Code rule 761-450.7"
+    sources:
+      - {label: "Rule 761-450.7, front windshields, windows or sidewings (Iowa Legislature)", url: "https://www.legis.iowa.gov/docs/iac/rule/761.450.7.pdf"}
+  - slug: kansas
+    name: Kansas
+    abbr: KS
+    front: 35
+    front_text: "Total light transmission of at least 35%, with non-reflective film."
+    back: {car: 35, mpv: 35}
+    rear: {car: 35, mpv: 35}
+    rear_text: "At least 35%, with non-reflective film."
+    windshield: "A non-reflective strip above the AS-1 line only, not red, yellow or amber."
+    reflect: "Film must be non-reflective."
+    tolerance: "None stated in the statute."
+    medical: "Clear UV-blocking film that passes at least 78% of light is allowed with a signed statement from a physician or optometrist, if the glass still meets the federal 70% standard."
+    extra: "A violation is a misdemeanor. A driver cited over medical film has 60 days to produce the signed statement or remove the film."
+    cite: "Kansas Statutes Annotated section 8-1749a"
+    sources:
+      - {label: "K.S.A. 8-1749a (Kansas Office of Revisor of Statutes)", url: "https://www.ksrevisor.gov/statutes/chapters/ch08/008_017_0049a.html"}
+  - slug: nebraska
+    name: Nebraska
+    abbr: NE
+    front: 35
+    front_text: "At least 35% light transmission."
+    back: {car: 20, mpv: any}
+    rear: {car: 20, mpv: any}
+    rear_text: "At least 20% on cars. The limit behind the front seat does not apply to multipurpose vehicles, vans or buses."
+    windshield: "Only clear film below the AS-1 line. Above it, film may not be red, yellow or amber. The AS-1 line is the marked line or 5 inches from the top, whichever is higher."
+    reflect: "No more than 35% luminous reflectance."
+    tolerance: "None stated in the section."
+    medical: "The section read for this page does not set out a medical exemption."
+    extra: "Tint may not substantially impair the ability to see into the vehicle. The limits apply to vehicles registered in Nebraska."
+    cite: "Nebraska Revised Statute 60-6,257"
+    sources:
+      - {label: "Revised Statute 60-6,257 (Nebraska Legislature)", url: "https://www.nebraskalegislature.gov/laws/statutes.php?statute=60-6%2C257"}
+  - slug: idaho
+    name: Idaho
+    abbr: ID
+    front: 35
+    front_text: "At least 35% light transmission, with non-reflective film."
+    back: {car: 20, mpv: 20}
+    rear: {car: 35, mpv: 35}
+    rear_text: "At least 35%. Idaho is unusual in allowing darker film on the rear side windows (20%) than on the rear window."
+    windshield: "Non-reflective tint above the AS-1 line, or in the top 6 inches if there is no line."
+    reflect: "No more than 35% luminous reflectance."
+    tolerance: "The statute states its limits as plus or minus 3."
+    medical: "With written verification from a physician, the windshield may go to 70% and the other windows to 20%. Keep the verification in the vehicle."
+    extra: "A violation is an infraction."
+    cite: "Idaho Code section 49-944"
+    sources:
+      - {label: "Idaho Code 49-944 (Idaho Legislature)", url: "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH9/SECT49-944/"}
+  - slug: west-virginia
+    name: West Virginia
+    abbr: WV
+    front: 35
+    front_text: "At least 35% light transmission."
+    back: {car: 35, mpv: any}
+    rear: {car: 35, mpv: any}
+    rear_text: "At least 35% on cars, with outside mirrors on both sides. The limit does not apply behind the driver on trucks, buses and multipurpose passenger vehicles."
+    windshield: "A non-reflective strip above the AS-1 line or in the top 5 inches, whichever is higher, not red, yellow or amber."
+    reflect: "No more than 20% reflectivity."
+    tolerance: "None stated in the statute."
+    medical: "An affidavit signed by a West Virginia physician or optometrist, carried in the vehicle at all times."
+    extra: "A violation is a misdemeanor with a fine of up to 200 dollars. Film must carry the maker's label in the lower left corner of the window."
+    cite: "West Virginia Code section 17C-15-36a"
+    sources:
+      - {label: "W. Va. Code 17C-15-36a (West Virginia Legislature)", url: "https://code.wvlegislature.gov/17C-15-36a/"}
+  - slug: hawaii
+    name: Hawaii
+    abbr: HI
+    front: 35
+    front_text: "Combined light transmittance of at least 35%."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Exempt from the limit if the vehicle has rearview mirrors on both sides. This covers sedans as well as vans, minivans, trucks and buses."
+    windshield: "A transparent strip above the AS-1 area, or in the top 4 inches if there are no AS-1 markings."
+    reflect: "Mirrored or highly reflective finishes that look red, yellow, amber or blue from outside are banned."
+    tolerance: "The statute states the limit as 35% plus or minus 6."
+    medical: "The statute contains no medical exemption from the tint limits."
+    extra: "Fines are 300 to 550 dollars for the owner and 700 to 1,200 dollars for the installer. Keep the installer's compliance certificate in the vehicle."
+    cite: "Hawaii Revised Statutes section 291-21.5"
+    sources:
+      - {label: "HRS 291-21.5 (Hawaii State Legislature)", url: "https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0291/HRS_0291-0021_0005.htm"}
+  - slug: new-hampshire
+    name: New Hampshire
+    abbr: NH
+    front: 70
+    front_text: "At least 70% light transmittance."
+    back: {car: 35, mpv: any}
+    rear: {car: 35, mpv: any}
+    rear_text: "At least 35% on cars. Multipurpose passenger vehicles and pickup trucks may match the level federal rules allow for factory-tinted rear glass. Tint behind the driver requires outside mirrors on both sides."
+    windshield: "No aftermarket tint, apart from a strip in the top 6 inches that passes at least 35%."
+    reflect: "The statute does not address reflectance."
+    tolerance: "None stated in the statute."
+    medical: "The DMV grants a medical waiver on a physician-signed application. It lasts 2 years and has no fee."
+    extra: "A New Hampshire vehicle with aftermarket windshield tint cannot be sold or pass inspection."
+    cite: "New Hampshire Revised Statutes Annotated 266:58-a"
+    sources:
+      - {label: "RSA 266:58-a (New Hampshire General Court)", url: "https://www.gc.nh.gov/rsa/html/XXI/266/266-58-a.htm"}
+      - {label: "Tinted windows (New Hampshire DMV)", url: "https://www.dmv.nh.gov/vehicles-boats-or-titles/inspections-emissions/tinted-windows"}
+  - slug: maine
+    name: Maine
+    abbr: ME
+    front: 35
+    front_text: "At least 35% light transmittance, net of glass and film."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Exempt from the 35% limit if the vehicle has two outside mirrors, one on each side. Without them the limit is 35%."
+    windshield: "Tint above the AS-1 line only, or in a 5 inch strip at the top if there is no line."
+    reflect: "Reflective material is banned on every window."
+    tolerance: "None stated in the statute."
+    medical: "The Chief of the State Police can exempt a vehicle when sunlight harms the health of the owner or a regular occupant."
+    extra: "A vehicle with aftermarket tint needs a light transmittance certificate, shown at inspection. A violation carries a forfeiture of at least 100 dollars."
+    cite: "Maine Revised Statutes Title 29-A, section 1916"
+    sources:
+      - {label: "Title 29-A, section 1916 (Maine Legislature)", url: "https://legislature.maine.gov/statutes/29-A/title29-Asec1916.html"}
