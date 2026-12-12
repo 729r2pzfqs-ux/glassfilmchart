@@ -87,8 +87,8 @@ states:
     extra: "Passenger cars older than 1998 follow a separate rear window standard (VESC-20)."
     cite: "67 Pennsylvania Code sections 175.67 and 175.263, Table X"
     sources:
-      - {label: "67 Pa. Code 175.263, sun screening location (Cornell Legal Information Institute)", url: "https://law.cornell.edu/regulations/pennsylvania/67-Pa-Code-SS-175-263"}
-      - {label: "67 Pa. Code chapter 175, Table X, acceptable light transmittance levels (Justia)", url: "https://regulations.justia.com/states/pennsylvania/title-67/part-i/subpart-a/article-vii/chapter-175/subchapter-o/table-x"}
+      - {label: "67 Pa. Code 175.263, sun screening location (Cornell Legal Information Institute)", url: "https://www.law.cornell.edu/regulations/pennsylvania/67-Pa-Code-SS-175-263"}
+      - {label: "67 Pa. Code chapter 175, Table X, acceptable light transmittance levels (Justia)", url: "https://regulations.justia.com/states/pennsylvania/title-67/part-i/subpart-a/article-vii/chapter-175/subchapter-o/table-x/"}
   - slug: illinois
     name: Illinois
     abbr: IL
@@ -136,8 +136,8 @@ states:
     extra: "A violation is a misdemeanor, and the law applies to out-of-state vehicles too. Compliance labels are no longer required."
     cite: "Official Code of Georgia section 40-8-73.1"
     sources:
-      - {label: "Georgia's window tint law (Georgia Department of Public Safety)", url: "https://dps.georgia.gov/node/127"}
-      - {label: "O.C.G.A. 40-8-73.1 (Justia)", url: "https://law.justia.com/codes/georgia/title-40/chapter-8/article-1/part-4/section-40-8-73-1"}
+      - {label: "Georgia's window tint law (Georgia Department of Public Safety)", url: "https://dps.georgia.gov/georgiaaposs-new-window-tint-law"}
+      - {label: "O.C.G.A. 40-8-73.1 (Justia)", url: "https://law.justia.com/codes/georgia/title-40/chapter-8/article-1/part-4/section-40-8-73-1/"}
   - slug: north-carolina
     name: North Carolina
     abbr: NC
@@ -265,7 +265,7 @@ states:
     extra: "Police may stop a vehicle to check its tint, but may not search or detain it for a tint violation alone."
     cite: "Indiana Code section 9-19-19-4"
     sources:
-      - {label: "IC 9-19-19-4 (Justia)", url: "https://law.justia.com/codes/indiana/title-9/article-19/chapter-19/section-9-19-19-4"}
+      - {label: "IC 9-19-19-4 (Justia)", url: "https://law.justia.com/codes/indiana/title-9/article-19/chapter-19/section-9-19-19-4/"}
       - {label: "What is the Indiana law concerning tinted windows (State of Indiana)", url: "https://faqs.in.gov/hc/en-us/articles/115005064087-What-is-the-Indiana-law-concerning-tinted-windows"}
   - slug: missouri
     name: Missouri
@@ -379,7 +379,7 @@ states:
     extra: "Tint must carry a visible compliance sticker fixed by the tint dealer. The manufacturer's label decides whether a vehicle counts as multipurpose."
     cite: "Code of Alabama, Title 32, Chapter 5C"
     sources:
-      - {label: "Alabama tinting regulations (Alabama Law Enforcement Agency)", url: "https://www.alea.gov/dps/highway-patrol/alabama-tinting-regulations"}
+      - {label: "Alabama tinting regulations (Alabama Law Enforcement Agency)", url: "https://www.alea.gov/resources/laws/alabama-tinting-regulations"}
   - slug: louisiana
     name: Louisiana
     abbr: LA
@@ -588,7 +588,6 @@ states:
     cite: "New Hampshire Revised Statutes Annotated 266:58-a"
     sources:
       - {label: "RSA 266:58-a (New Hampshire General Court)", url: "https://www.gc.nh.gov/rsa/html/XXI/266/266-58-a.htm"}
-      - {label: "Tinted windows (New Hampshire DMV)", url: "https://www.dmv.nh.gov/vehicles-boats-or-titles/inspections-emissions/tinted-windows"}
   - slug: maine
     name: Maine
     abbr: ME
@@ -620,7 +619,7 @@ states:
     extra: "Hearses, ambulances and government vehicles are exempt, as are multipurpose vehicles with factory-installed tint."
     cite: "Montana Code Annotated section 61-9-405"
     sources:
-      - {label: "MCA 61-9-405 (Justia copy of the 2021 code)", url: "https://law.justia.com/codes/montana/2021/title-61/chapter-9/part-4/section-61-9-405"}
+      - {label: "MCA 61-9-405 (Justia copy of the 2021 code)", url: "https://law.justia.com/codes/montana/2021/title-61/chapter-9/part-4/section-61-9-405/"}
   - slug: delaware
     name: Delaware
     abbr: DE
@@ -668,7 +667,7 @@ states:
     extra: "The limits come from a Department of Public Safety regulation."
     cite: "Alaska Administrative Code 13 AAC 04.223"
     sources:
-      - {label: "13 AAC 04.223, tinted vehicle windows (Justia)", url: "https://regulations.justia.com/states/alaska/title-13/part-1/chapter-04/article-4/section-13-aac-04-223"}
+      - {label: "13 AAC 04.223, tinted vehicle windows (Justia)", url: "https://regulations.justia.com/states/alaska/title-13/part-1/chapter-04/article-4/section-13-aac-04-223/"}
   - slug: vermont
     name: Vermont
     abbr: VT
@@ -798,4 +797,4 @@ states:
     cite: "New Mexico Statutes section 66-3-846.1"
     sources:
       - {label: "NMSA 66-3-846.1 (Justia copy of the 2006 statute)", url: "https://law.justia.com/codes/new-mexico/2006/nmrc/jd_66-3-8461-17fcf.html"}
-      - {label: "House Bill 286 (2023), text of the section (New Mexico Legislature)", url: "https://nmlegis.gov/Sessions/23%20Regular/final/HB0286.PDF"}
+      - {label: "House Bill 286 (2023), text of the section (New Mexico Legislature)", url: "https://www.nmlegis.gov/Sessions/23%20Regular/final/HB0286.PDF"}
