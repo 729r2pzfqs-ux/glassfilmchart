@@ -1,0 +1,215 @@
+# Automotive film specifications, copied from each maker's own published data
+# sheet. Nothing here is estimated. Row order:
+#   [shade label, VLT, TSER, IRER (780-2500 nm), maker's headline IR figure,
+#    UV block, glare reduction, visible light reflectance (exterior)]
+# All values are percentages. Strings (">99") are printed as published.
+checked: 2026-12-12
+
+makers:
+  3m:
+    name: 3M
+    ir_short: IRR
+    ir_label: infrared rejection from 900 to 1,000 nm
+    method: "3M tests to ANSI/NFRC 200 and publishes two sets of figures: film on 6 mm clear glass with 89% VLT, and film on 6 mm green automotive glass with 73% VLT. Its infrared rejection figure covers 900 to 1,000 nm and is measured on the film alone."
+  llumar:
+    name: LLumar
+    ir_short: SIRR
+    ir_label: selective infrared rejection
+    method: "Eastman, the maker of LLumar, states that the values follow NFRC guidelines and are calculated for single-pane, nominal 6 mm (1/4 inch) clear glass, from representative samples with normal manufacturing variance."
+  xpel:
+    name: XPEL
+    ir_short: IR 1,025 nm
+    ir_label: infrared rejection at a single wavelength
+    method: "XPEL measures film applied to 3 mm (1/8 inch) glass with a spectrophotometer and reports visible and solar data to EN 410, with a stated tolerance of plus or minus 3%. Its headline infrared figure is taken at a single wavelength, 1,025 nm."
+
+series:
+  - slug: 3m-ceramic-ir
+    maker: 3m
+    name: Ceramic IR
+    type: ceramic
+    blurb: "Ceramic IR is 3M's ceramic automotive film, sold in seven shades."
+    doc: "3M Automotive Window Film Ceramic IR Series Technical Data Sheet, Revision B, July 2021"
+    url: "https://multimedia.3m.com/mws/media/1919598O/3m-automotive-window-film-ceramic-ir-series-tech-data-sheet.pdf"
+    tables:
+      - glass: "6 mm clear glass (89% VLT)"
+        rows:
+          - ["5", 6, 63, 63, 95, 99.9, 93, 5]
+          - ["15", 19, 59, 61, 90, 99.8, 78, 5]
+          - ["25", 31, 57, 63, 90, 99.7, 65, 5]
+          - ["30", 37, 55, 62, 88, 99.9, 58, 6]
+          - ["35", 45, 52, 61, 85, 99.6, 49, 5]
+          - ["50", 60, 47, 60, 83, 99.6, 32, 7]
+          - ["70", 78, 41, 58, 78, 99.2, 12, 8]
+      - glass: "6 mm green automotive glass (73% VLT)"
+        auto: true
+        rows:
+          - ["5", 5, 66, 67, 95, 99.9, 93, 4]
+          - ["15", 16, 63, 67, 90, 99.9, 78, 5]
+          - ["25", 25, 61, 67, 90, 99.9, 65, 5]
+          - ["30", 30, 60, 67, 88, 99.9, 59, 5]
+          - ["35", 37, 58, 67, 85, 99.8, 49, 5]
+          - ["50", 50, 54, 66, 83, 99.8, 32, 6]
+          - ["70", 64, 51, 66, 78, 99.6, 12, 7]
+
+  - slug: 3m-color-stable
+    maker: 3m
+    name: Color Stable
+    type: nano-carbon
+    blurb: "Color Stable is 3M's non-metal carbon film, sold in four shades."
+    doc: "3M Automotive Window Film Color Stable Series Technical Data Sheet, Revision B, October 2021"
+    url: "https://multimedia.3m.com/mws/media/1919600O/3m-automotive-window-film-color-stable-series-tds-rc.pdf"
+    tables:
+      - glass: "6 mm clear glass (89% VLT)"
+        rows:
+          - ["5", 9, 57, 51, 70, 99.0, 90, 5]
+          - ["20", 19, 51, 44, 58, 99.0, 79, 5]
+          - ["35", 39, 40, 36, 39, 98.0, 56, 5]
+          - ["50", 52, 35, 33, 27, 98.0, 42, 5]
+      - glass: "6 mm green automotive glass (73% VLT)"
+        auto: true
+        rows:
+          - ["5", 7, 64, 63, 70, 99.0, 94, 4]
+          - ["20", 15, 60, 61, 58, 99.0, 79, 4]
+          - ["35", 32, 55, 58, 39, 98.0, 56, 5]
+          - ["50", 43, 51, 57, 27, 98.0, 42, 5]
+
+  - slug: 3m-crystalline
+    maker: 3m
+    name: Crystalline
+    type: multilayer optical
+    blurb: "Crystalline is 3M's multilayer optical film, built for high heat rejection in light shades. The data sheet lists eight shades."
+    doc: "3M Automotive Window Film Crystalline Series Technical Data Sheet, Revision E, May 2024"
+    url: "https://multimedia.3m.com/mws/media/2672231O/3m-automotive-window-film-crystalline-series-technical-data-sheet.pdf"
+    tables:
+      - glass: "6 mm clear glass (89% VLT)"
+        rows:
+          - ["15", 17, 62, 66, 98, 99.9, 81, 7]
+          - ["30", 35, 59, 70, 98, 99.9, 61, 7]
+          - ["35", 40, 57, 69, 98, 99.9, 55, 6]
+          - ["40", 50, 54, 68, 98, 99.9, 44, 7]
+          - ["50", 59, 52, 69, 98, 99.9, 34, 7]
+          - ["60", 69, 49, 68, 97, 99.8, 22, 8]
+          - ["70", 78, 43, 63, 97, 99.8, 12, 9]
+          - ["80", 88, 32, 48, 95, 99.8, 1, 9]
+      - glass: "6 mm green automotive glass (73% VLT)"
+        auto: true
+        rows:
+          - ["15", 14, 64, 66, 98, 99.9, 81, 5]
+          - ["30", 29, 61, 68, 98, 99.9, 61, 6]
+          - ["35", 33, 60, 67, 98, 99.9, 55, 6]
+          - ["40", 41, 58, 67, 98, 99.9, 44, 6]
+          - ["50", 48, 56, 68, 98, 99.9, 34, 7]
+          - ["60", 57, 54, 67, 97, 99.9, 22, 7]
+          - ["70", 64, 51, 65, 97, 99.9, 13, 8]
+          - ["80", 72, 45, 59, 95, 99.9, 2, 8]
+
+  - slug: llumar-irx
+    maker: llumar
+    name: IRX
+    type: ceramic
+    blurb: "IRX is LLumar's infrared-rejecting ceramic film and the top of its automotive range. The charcoal version comes in seven shades."
+    doc: "LLumar Automotive Window Tint specifications, document LL0116NAEN (03/26)"
+    url: "https://llumar.com/content/dam/eastman/performance-films/llumar/documents/LL0116NAEN_AutoSpecs_screen.pdf"
+    tables:
+      - glass: "6 mm clear glass"
+        rows:
+          - ["05", 6, 62, 60, 86, ">99", 94, 5]
+          - ["15", 20, 59, 61, 88, ">99", 78, 5]
+          - ["25", 26, 57, 59, 85, ">99", 70, 5]
+          - ["30", 33, 56, 60, 87, ">99", 63, 5]
+          - ["35", 39, 54, 60, 87, ">99", 56, 6]
+          - ["40", 42, 53, 60, 87, ">99", 53, 6]
+          - ["50", 54, 50, 60, 87, ">99", 39, 7]
+
+  - slug: llumar-ctx
+    maker: llumar
+    name: CTX
+    type: ceramic
+    blurb: "CTX is LLumar's ceramic film, positioned below IRX. The charcoal version comes in seven shades."
+    doc: "LLumar Automotive Window Tint specifications, document LL0116NAEN (03/26)"
+    url: "https://llumar.com/content/dam/eastman/performance-films/llumar/documents/LL0116NAEN_AutoSpecs_screen.pdf"
+    tables:
+      - glass: "6 mm clear glass"
+        rows:
+          - ["05", 5, 58, 50, 72, ">99", 94, 5]
+          - ["15", 20, 53, 49, 69, ">99", 78, 5]
+          - ["25", 28, 50, 47, 66, ">99", 69, 5]
+          - ["30", 34, 49, 48, 68, ">99", 62, 6]
+          - ["35", 37, 48, 48, 69, ">99", 58, 6]
+          - ["40", 44, 47, 49, 69, ">99", 50, 6]
+          - ["50", 55, 43, 48, 68, ">99", 37, 7]
+
+  - slug: llumar-atr
+    maker: llumar
+    name: ATR
+    type: metallized
+    blurb: "ATR is LLumar's metallized film. The charcoal version comes in seven shades."
+    doc: "LLumar Automotive Window Tint specifications, document LL0116NAEN (03/26)"
+    url: "https://llumar.com/content/dam/eastman/performance-films/llumar/documents/LL0116NAEN_AutoSpecs_screen.pdf"
+    tables:
+      - glass: "6 mm clear glass"
+        rows:
+          - ["05", 5, 61, 54, 68, ">99", 94, 6]
+          - ["15", 18, 48, 38, 51, ">99", 80, 5]
+          - ["20", 25, 47, 39, 52, ">99", 71, 6]
+          - ["30", 34, 44, 38, 51, ">99", 61, 7]
+          - ["35", 37, 44, 40, 53, ">99", 59, 8]
+          - ["40", 46, 41, 38, 51, ">99", 48, 8]
+          - ["50", 52, 35, 32, 44, ">99", 41, 7]
+
+  - slug: llumar-atc
+    maker: llumar
+    name: ATC
+    type: dyed
+    blurb: "ATC is LLumar's dyed film and the entry point of its automotive range. The charcoal version comes in seven shades."
+    doc: "LLumar Automotive Window Tint specifications, document LL0116NAEN (03/26)"
+    url: "https://llumar.com/content/dam/eastman/performance-films/llumar/documents/LL0116NAEN_AutoSpecs_screen.pdf"
+    tables:
+      - glass: "6 mm clear glass"
+        rows:
+          - ["05", 5, 44, 22, 29, ">99", 94, 5]
+          - ["15", 18, 40, 22, 29, ">99", 79, 5]
+          - ["20", 25, 38, 22, 29, ">99", 72, 6]
+          - ["30", 33, 36, 22, 29, ">99", 63, 6]
+          - ["35", 38, 35, 22, 29, ">99", 57, 6]
+          - ["40", 43, 33, 22, 28, ">99", 51, 6]
+          - ["50", 60, 28, 22, 28, ">99", 32, 7]
+
+  - slug: xpel-prime-xr-plus
+    maker: xpel
+    name: PRIME XR PLUS
+    type: ceramic
+    blurb: "PRIME XR PLUS is XPEL's top ceramic automotive film, sold in eight shades."
+    doc: "XPEL PRIME window film specification sheet, USA, Rev 05/23"
+    url: "https://www.xpel.com/web-assets/downloads/XPEL_PRIME_spec_sheet_USA_Rev0523.pdf"
+    tables:
+      - glass: "3 mm glass"
+        rows:
+          - ["5", 5, 71, 70, 96, 99, 95, 6]
+          - ["15", 12, 69, 70, 96, 99, 88, 6]
+          - ["20", 18, 66, 70, 96, 99, 80, 7]
+          - ["30", 31, 61, 70, 96, 99, 66, 7]
+          - ["35", 38, 59, 70, 96, 99, 58, 7]
+          - ["45", 45, 58, 70, 96, 99, 51, 7]
+          - ["55", 57, 53, 70, 96, 99, 37, 8]
+          - ["70", 67, 52, 67, 92, 99, 27, 9]
+
+  - slug: xpel-prime-cs
+    maker: xpel
+    name: PRIME CS Black
+    type: dyed
+    blurb: "PRIME CS Black is XPEL's dyed, colour-stable film and the entry point of the PRIME range."
+    doc: "XPEL PRIME window film specification sheet, USA, Rev 05/23"
+    url: "https://www.xpel.com/web-assets/downloads/XPEL_PRIME_spec_sheet_USA_Rev0523.pdf"
+    tables:
+      - glass: "3 mm glass"
+        rows:
+          - ["5", 5, 45, 11, 12, 99, 95, 5]
+          - ["15", 16, 41, 11, 12, 99, 82, 6]
+          - ["20", 22, 42, 11, 12, 99, 78, 5]
+          - ["30", 32, 36, 11, 12, 99, 65, 6]
+          - ["35", 34, 36, 11, 12, 99, 62, 6]
+          - ["43", 43, 33, 11, 12, 99, 53, 6]
+          - ["50", 51, 29, 11, 12, 99, 45, 6]
+          - ["55", 55, 29, 11, 12, 99, 40, 7]
+          - ["70", 70, 24, 11, 12, 99, 23, 7]

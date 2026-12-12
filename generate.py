@@ -13,6 +13,7 @@ Rules this file enforces at build time:
 import datetime
 import html
 import json
+import math
 import re
 import shutil
 import sys
@@ -106,6 +107,7 @@ NAV = [
     ("/tint-percentages/", "Tint percentages"),
     ("/tint-laws/", "Tint laws"),
     ("/vlt-calculator/", "VLT calculator"),
+    ("/film-specs/", "Film specs"),
     ("/window-tint-types/", "Film types"),
     ("/home-window-film/", "Home film"),
 ]
@@ -199,6 +201,8 @@ def footer():
         <li><a href="/tint-percentages/">Tint percentage chart</a></li>
         <li><a href="/vlt-calculator/">VLT calculator</a></li>
         <li><a href="/window-tint-types/">Film types</a></li>
+        <li><a href="/film-to-glass-chart/">Film to glass chart</a></li>
+        <li><a href="/film-specs/">Film specs</a></li>
       </ul></div>
       <div><h2>Percentages</h2><ul>{pct_links}{pct_links2}</ul></div>
       <div><h2>Home film</h2><ul><li><a href="/home-window-film/">All home film guides</a></li>{home_links}</ul></div>
@@ -474,6 +478,8 @@ def build_home():
 <li><a class="card" href="/tint-visualizer/"><b>Tint visualiser</b><span>Full-size preview from 5% to 90%, three viewpoints, film tones and paint colours.</span></a></li>
 <li><a class="card" href="/tint-laws/"><b>Tint laws by state</b><span>Legal limits by window, checked against each state's own statute, with an is-my-tint-legal checker.</span></a></li>
 <li><a class="card" href="/vlt-calculator/"><b>VLT calculator</b><span>Combine factory glass and film, or find the film that meets a legal limit.</span></a></li>
+<li><a class="card" href="/film-to-glass-chart/"><b>Film to glass chart</b><span>What each film shade reads on factory glass and privacy glass, and which film meets a legal limit.</span></a></li>
+<li><a class="card" href="/film-specs/"><b>Film specs by brand</b><span>VLT, heat rejection, infrared and UV figures for 3M, LLumar and XPEL films, from the makers' data sheets.</span></a></li>
 <li><a class="card" href="/window-tint-types/"><b>Film types compared</b><span>Dyed, metalized, carbon and ceramic: heat, fading and signal problems.</span></a></li>
 <li><a class="card" href="/tint-percentages/"><b>Tint percentage chart</b><span>Every common shade side by side with privacy and night-driving notes.</span></a></li>
 </ul>
@@ -533,7 +539,7 @@ def build_percent_hub():
 <h2>How to choose a percentage</h2>
 <ol>
 <li><strong>Start with the law.</strong> Find the limit for each window position where the car is registered. That sets the darkest you can go on the front doors.</li>
-<li><strong>Allow for the glass.</strong> Factory glass already blocks some light. Use the <a href="/vlt-calculator/">VLT calculator</a> to see what a film will measure once fitted.</li>
+<li><strong>Allow for the glass.</strong> Factory glass already blocks some light. Use the <a href="/film-to-glass-chart/">film to glass chart</a> or the <a href="/vlt-calculator/">VLT calculator</a> to see what a film will measure once fitted.</li>
 <li><strong>Be honest about night driving.</strong> If you drive unlit roads, or already dislike driving at night, stay at 30% or lighter on the front doors.</li>
 <li><strong>Decide what you want it for.</strong> For privacy you need 20% or darker. For heat alone, a light ceramic film does the job.</li>
 <li><strong>Look before you buy.</strong> Try the shades in the <a href="/tint-visualizer/">tint visualiser</a>, then check samples on your own glass.</li>
@@ -664,6 +670,7 @@ def build_calc():
 {"".join(f'<tr><th><a href="{tint_url(p)}">{p}%</a></th><td>{p*.80:.0f}%</td><td>{p*.75:.0f}%</td><td>{p*.70:.0f}%</td><td>{p*.20:.0f}%</td></tr>' for p in PCTS)}
 </tbody></table></div>
 <div class="prose">
+<p>The full grid, with privacy glass and real film measurements, is in the <a href="/film-to-glass-chart/">film to glass chart</a>.</p>
 <h2>Getting a real measurement</h2>
 <p>The calculator is exact arithmetic, but it depends on knowing your glass. Tint shops and many inspection stations have a tint meter and will measure a window in seconds. Meters carry a small tolerance, and some states allow a few points of variance, so avoid choosing a film that lands exactly on the limit.</p>
 </div>
@@ -911,6 +918,212 @@ def build_laws():
              desc, body, [cld, fld], scripts=["laws.js"])
 
 
+# --------------------------------------------------------------------------
+# Film to glass chart and film spec pages
+# --------------------------------------------------------------------------
+
+FILMS = load("films.yaml")
+MAKERS = FILMS["makers"]
+SERIES = FILMS["series"]
+FILM_CHECKED = FILMS["checked"].strftime("%-d %B %Y")
+GLASS_COLS = [90, 85, 80, 75, 70]
+PRIVACY_COLS = [25, 20, 15]
+FILM_ROWS = [5, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80]
+
+
+def series_title(s):
+    return f"{MAKERS[s['maker']]['name']} {s['name']}"
+
+
+def series_url(s):
+    return f"/film-specs/{s['slug']}/"
+
+
+def rng(vals):
+    return f"{min(vals)}%" if min(vals) == max(vals) else f"{min(vals)} to {max(vals)}%"
+
+
+def spec_table(s, t):
+    m = MAKERS[s["maker"]]
+    rows = "".join(
+        f'<tr><th>{esc(series_title(s))} {esc(r[0])}</th><td>{r[1]}%</td><td>{r[2]}%</td><td>{r[3]}%</td>'
+        f'<td>{esc(str(r[4]))}%</td><td>{esc(str(r[5]))}%</td><td>{r[6]}%</td><td>{r[7]}%</td></tr>'
+        for r in t["rows"])
+    return ('<div class="table-scroll"><table><thead><tr><th>Film</th><th>VLT</th>'
+            '<th>Heat rejected (TSER)</th><th>IR energy (IRER)</th>'
+            f'<th>{esc(m["ir_short"])}</th><th>UV block</th><th>Glare cut</th>'
+            f'<th>Reflectance</th></tr></thead><tbody>{rows}</tbody></table></div>')
+
+
+def measured_on_auto_glass():
+    """3M publishes each shade on 73% green automotive glass. Compare it with
+    the simple multiplication of the clear-glass figure."""
+    out = []
+    for s in SERIES:
+        auto = [t for t in s["tables"] if t.get("auto")]
+        if not auto:
+            continue
+        for r in auto[0]["rows"]:
+            out.append(f'<tr><th><a href="{series_url(s)}">{esc(series_title(s))} {esc(r[0])}</a></th>'
+                       f'<td>{esc(r[0])}%</td><td>{r[1]}%</td></tr>')
+    return ('<div class="table-scroll"><table><thead><tr><th>Film</th><th>Shade name</th>'
+            '<th>Measured on 73% VLT car glass</th></tr></thead>'
+            f'<tbody>{"".join(out)}</tbody></table></div>')
+
+
+def build_film_glass():
+    c, cld = crumbs([(None, "Film to glass chart")])
+    head_cells = "".join(f"<th>{g}% glass</th>" for g in GLASS_COLS + PRIVACY_COLS)
+    rows = "".join(
+        "<tr><th>" + (f'<a href="{tint_url(p)}">{p}% film</a>' if p in PCTS else f"{p}% film") + "</th>"
+        + "".join(f"<td>{p * g / 100:.0f}%</td>" for g in GLASS_COLS + PRIVACY_COLS) + "</tr>"
+        for p in FILM_ROWS)
+    limits = sorted({s["front"] for s in STATES if isinstance(s["front"], int)}, reverse=True)
+
+    def need(limit, glass):
+        f = math.ceil(limit * 100 / glass - 1e-9)
+        return "No film fits" if f > 100 else f"{f}% or lighter"
+
+    def states_at(limit):
+        names = [s for s in STATES if s["front"] == limit]
+        if len(names) > 4:
+            return f"{len(names)} states"
+        return ", ".join(f'<a href="/tint-laws/{s["slug"]}/">{esc(s["name"])}</a>' for s in names)
+
+    lrows = "".join(
+        f"<tr><th>{l}%</th>" + "".join(f"<td>{need(l, g)}</td>" for g in (80, 75, 70))
+        + f"<td>{states_at(l)}</td></tr>" for l in limits)
+    faq = [
+        {"q": "What does 35% film measure on factory glass?",
+         "a": "It depends on the glass. By multiplication, a film that passes 35% reads about 28% on 80% glass, 26% on 75% glass and 25% on 70% glass. 3M's own data sheet shows its Color Stable 35 at 32% on 73% car glass, because the bare film is lighter than its name."},
+        {"q": "Can I put film over factory privacy glass?",
+         "a": "Yes, and many owners do it for heat and UV protection. The result gets dark quickly: a 35% film over 20% privacy glass reads about 7%. A 70% or 80% film keeps the look almost unchanged."},
+        {"q": "Why does my tint meter read differently from this chart?",
+         "a": "The chart is exact arithmetic for the numbers you put in, but glass varies between cars and film shade names are nominal. A film sold as 35 may pass a few points more or less than 35% on its own. Meters also carry a tolerance of a few points."},
+    ]
+    fq, fld = faq_block(faq)
+    body = f"""{c}
+<h1>Film to glass chart: net tint by film and glass</h1>
+<p class="answer"><strong>Find the film in the left column and your glass along the top. The cell is what a tint meter should read.</strong> Film and glass multiply, so 35% film on 75% glass gives about 26%, and the same film over 20% privacy glass gives 7%.</p>
+<div class="table-scroll"><table><thead><tr><th>Film VLT</th>{head_cells}</tr></thead><tbody>
+{rows}
+</tbody></table></div>
+<p class="prose">Columns from 70 to 90% cover ordinary factory side glass. The 15 to 25% columns are the dark privacy glass fitted behind the front doors of many SUVs, vans and pickups. For any other pair of numbers, use the <a href="/vlt-calculator/">VLT calculator</a>.</p>
+<div class="prose">
+<h2>Which film meets a front window limit</h2>
+<p>State limits apply to the film and glass together. This table turns each front side window limit found in the <a href="/tint-laws/">state tint laws</a> we have checked into the lightest film that still meets it on three common glass values. Leave a few points of margin, because meters and film both vary.</p>
+</div>
+<div class="table-scroll"><table><thead><tr><th>Legal limit (net VLT)</th><th>Film on 80% glass</th><th>Film on 75% glass</th><th>Film on 70% glass</th><th>Where the front limit applies</th></tr></thead><tbody>
+{lrows}
+</tbody></table></div>
+<div class="prose">
+<h2>What real films measure on car glass</h2>
+<p>The shade name on a film is a label, not a measurement. 3M publishes what each of its films reads when applied to 6 mm green automotive glass with 73% VLT, which is close to the side glass on many cars. These are the maker's own figures, taken from the data sheets linked on each <a href="/film-specs/">film spec page</a>.</p>
+</div>
+{measured_on_auto_glass()}
+<div class="prose">
+<p>Notice that several films read lighter than multiplication of the shade name would suggest. A film named 35 would give about 26% on 73% glass if it passed exactly 35%, yet the three films named 35 above read between 32 and 37%. Other films run darker than their name. Ask the shop for the film's data sheet, or have a sample metered on your own window.</p>
+<h2>How to find your glass value</h2>
+<p>There is no reliable list by car model, since glass differs by trim, year and supplier. A tint shop or inspection station can meter bare glass in seconds. If you cannot measure, 75% is a reasonable working figure for clear side glass and 20% for privacy glass, and the answer will be within a few points.</p>
+</div>
+{LAW_NOTE}
+{fq}
+<p class="updated">Film figures read from the makers' data sheets on {FILM_CHECKED}. Last updated {UPDATED}</p>"""
+    page("/film-to-glass-chart/", "Film to Glass Chart: Net VLT of Tint on Factory Glass",
+         "Film to glass chart: the net tint of 5 to 80% film on 70 to 90% factory glass and on privacy glass. 35% film on 75% glass reads 26%. With legal limit table.",
+         body, [cld, fld])
+
+
+def build_film_specs():
+    c, cld = crumbs([(None, "Film specs")])
+
+    def first(s):
+        return s["tables"][0]["rows"]
+
+    rows = "".join(
+        f'<tr><th><a href="{series_url(s)}">{esc(series_title(s))}</a></th><td>{esc(s["type"].capitalize())}</td>'
+        f'<td>{len(first(s))}</td><td>{rng([r[1] for r in first(s)])}</td><td>{rng([r[2] for r in first(s)])}</td>'
+        f'<td>{rng([r[3] for r in first(s)])}</td></tr>' for s in SERIES)
+    mid = []
+    for s in SERIES:
+        r = next((r for r in first(s) if r[0] == "35"), None)
+        if r:
+            mid.append(f'<tr><th><a href="{series_url(s)}">{esc(series_title(s))} 35</a></th><td>{r[1]}%</td>'
+                       f'<td>{r[2]}%</td><td>{r[3]}%</td><td>{r[6]}%</td>'
+                       f'<td>{esc(s["tables"][0]["glass"])}</td></tr>')
+    methods = "".join(f"<li><strong>{esc(m['name'])}.</strong> {esc(m['method'])}</li>" for m in MAKERS.values())
+    nfilms = sum(len(first(s)) for s in SERIES)
+    body = f"""{c}
+<h1>Window film specs by brand and series</h1>
+<p class="answer"><strong>{nfilms} automotive films in {len(SERIES)} series from 3M, LLumar and XPEL, with the numbers each maker publishes.</strong> Every figure is copied from the maker's own data sheet, which is linked on the series page. Nothing here is estimated or measured by us.</p>
+<div class="table-scroll"><table><thead><tr><th>Series</th><th>Film type</th><th>Shades</th><th>VLT range</th><th>Total solar energy rejected</th><th>IR energy rejection</th></tr></thead><tbody>
+{rows}
+</tbody></table></div>
+<div class="prose">
+<h2>The 35 shade in each series</h2>
+<p>The medium shade is the easiest place to see how film type changes heat rejection at a similar darkness. Compare within one brand first. Figures from different brands are measured on different test glass, so small gaps between brands do not mean much.</p>
+</div>
+<div class="table-scroll"><table><thead><tr><th>Film</th><th>VLT</th><th>Total solar energy rejected</th><th>IR energy rejection</th><th>Glare reduction</th><th>Test glass</th></tr></thead><tbody>
+{"".join(mid)}
+</tbody></table></div>
+<div class="prose">
+<h2>How to read the numbers</h2>
+<ul>
+<li><strong>VLT</strong> is visible light transmission: how much light gets through the film and the test glass. It is rarely equal to the shade name. See the <a href="/film-to-glass-chart/">film to glass chart</a> for what a film reads on car glass.</li>
+<li><strong>Total solar energy rejected (TSER)</strong> is the share of all the sun's energy the window keeps out. It is the best single number for how much cooler the car will feel.</li>
+<li><strong>IR energy rejection</strong> covers the infrared band from 780 to 2,500 nm, including heat the film absorbs and passes inward. It is a fair way to compare films.</li>
+<li><strong>Headline IR rejection</strong> figures in the high 90s are measured over a narrow band or at one wavelength. They look impressive and say less. Each series page labels which one the maker uses.</li>
+<li><strong>UV block</strong> is near 99% for every film here, including the cheapest dyed ones.</li>
+</ul>
+<h2>How each maker tests</h2>
+<ul>{methods}</ul>
+<p>For what the film types are and how they age, see <a href="/window-tint-types/">film types compared</a>.</p>
+</div>
+<p class="note"><strong>Independent reference.</strong> {SITE_NAME} is not affiliated with 3M, LLumar, Eastman or XPEL. Product names belong to their owners. Makers revise their films and data sheets, so confirm current figures with the maker or an authorised installer before you buy.</p>
+<p class="updated">Data sheets read on {FILM_CHECKED}. Last updated {UPDATED}</p>"""
+    page("/film-specs/", "Window Film Specs: 3M, LLumar and XPEL Compared",
+         f"Specs for {nfilms} car window films from 3M, LLumar and XPEL: VLT, total solar energy rejected, infrared, UV and glare, copied from each maker's data sheet.",
+         body, [cld])
+
+    for s in SERIES:
+        m = MAKERS[s["maker"]]
+        title = series_title(s)
+        path = series_url(s)
+        c, cld = crumbs([("/film-specs/", "Film specs"), (None, title)])
+        base = first(s)
+        vl, ts = [r[1] for r in base], [r[2] for r in base]
+        best = max(base, key=lambda r: r[2])
+        tables = "".join(f"<h2>{esc(title)} on {esc(t['glass'])}</h2>\n{spec_table(s, t)}" for t in s["tables"])
+        auto_note = ""
+        if len(s["tables"]) > 1:
+            auto_note = ("<p>The second table is the useful one for tint laws. It shows what each shade reads on green "
+                         "automotive glass with 73% VLT, which is the kind of number a roadside tint meter gives.</p>")
+        sibs = [o for o in SERIES if o["maker"] == s["maker"] and o is not s]
+        rel = ('<h2>More ' + esc(m["name"]) + ' series</h2><ul class="cards">' + "".join(
+            f'<li><a class="card" href="{series_url(o)}"><b>{esc(series_title(o))}</b><span>{esc(o["type"].capitalize())} film. '
+            f'TSER {rng([r[2] for r in first(o)])}.</span></a></li>' for o in sibs) + "</ul>") if sibs else ""
+        body = f"""{c}
+<h1>{esc(title)} specs: VLT, heat rejection and UV by shade</h1>
+<p class="answer"><strong>{esc(title)} comes in {len(base)} shades that measure {rng(vl)} VLT and reject {rng(ts)} of total solar energy on {esc(s['tables'][0]['glass'])}.</strong> {esc(s['blurb'])} The highest heat rejection is {esc(title)} {esc(best[0])} at {best[2]}%.</p>
+{tables}
+<div class="prose">
+{auto_note}
+<h2>Reading this table</h2>
+<p>The shade name is a label. The VLT column is what the maker measured, and it can sit several points above or below the name. Total solar energy rejected (TSER) is the number to compare for comfort. IRER is infrared energy rejection across 780 to 2,500 nm. The column headed "{esc(m['ir_short'])}" is the maker's headline infrared figure ({esc(m['ir_label'])}), which is measured more narrowly than IRER. The <a href="/film-specs/">film specs overview</a> explains each term.</p>
+<h2>How these figures were measured</h2>
+<p>{esc(m['method'])}</p>
+<p>Source: <a href="{esc(s['url'])}" rel="noopener nofollow" target="_blank">{esc(s['doc'])}</a>, read on {FILM_CHECKED}.</p>
+<h2>Will it be legal on your car?</h2>
+<p>Take the VLT from the table, allow for your own glass with the <a href="/film-to-glass-chart/">film to glass chart</a>, then compare the result with your state in <a href="/tint-laws/">tint laws by state</a>.</p>
+</div>
+{rel}
+<p class="note"><strong>Independent reference.</strong> {SITE_NAME} is not affiliated with {esc(m['name'])}. Makers revise their films and data sheets, so confirm current figures with the maker or an authorised installer.</p>
+<p class="updated">Data sheet read on {FILM_CHECKED}. Last updated {UPDATED}</p>"""
+        desc = (f"{title} specs for all {len(base)} shades: VLT {rng(vl)}, total solar energy rejected {rng(ts)}. "
+                f"UV, glare and infrared figures from the maker's data sheet.")
+        page(path, f"{title} Specs: VLT, TSER and IR Rejection by Shade", desc, body, [cld])
+
+
 def email_link():
     return f'<!--email_off--><a href="mailto:{EMAIL}">{EMAIL}</a><!--/email_off-->'
 
@@ -1039,6 +1252,8 @@ def main():
     build_percent_pages()
     build_calc()
     build_laws()
+    build_film_glass()
+    build_film_specs()
     build_guides()
     build_home_hub()
     build_static_pages()
