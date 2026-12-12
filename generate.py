@@ -782,7 +782,7 @@ def build_laws():
     fq, fld = faq_block(faq)
     body = f"""{c}
 <h1>Window tint laws by state</h1>
-<p class="answer"><strong>Every state sets its own tint limit, from no front film at all to 25% VLT.</strong> The table shows the minimum VLT for each window. We publish a state only after reading its own statute or agency page, so the list grows as each one is checked.</p>
+<p class="answer"><strong>Every state sets its own tint limit, from no front film at all to {min(x["front"] for x in STATES if isinstance(x["front"], int))}% VLT.</strong> The table shows the minimum VLT for each window. We publish a state only after reading its own statute or agency page, so the list grows as each one is checked.</p>
 <h2>Is my tint legal?</h2>
 {law_checker()}
 <h2>Legal tint limits, {n} states checked so far</h2>

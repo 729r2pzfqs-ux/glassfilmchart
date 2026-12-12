@@ -170,3 +170,165 @@ states:
     cite: "Michigan Compiled Laws section 257.709"
     sources:
       - {label: "MCL 257.709 (Michigan Legislature)", url: "https://capitol.legislature.mi.gov/documents/mcl/pdf/MCL-257-709.pdf"}
+  - slug: virginia
+    name: Virginia
+    abbr: VA
+    front: 50
+    front_text: "Film may not reduce total light transmittance below 50%."
+    back: {car: 35, mpv: any}
+    rear: {car: 35, mpv: any}
+    rear_text: "At least 35% on cars. Multipurpose passenger vehicles and pickup trucks may go darker. Any film requires a mirror on each side that shows 200 feet to the rear."
+    windshield: "No film, except to replace the manufacturer's sunshield at the top. Clear film that meets the federal glazing standard is allowed."
+    reflect: "No more than 20% reflectance, and no holographic or prism effect."
+    tolerance: "Police measurements receive a tolerance of minus 7 percentage points."
+    medical: "The section read for this page does not set out a medical exemption for private vehicles. Ask the Virginia DMV."
+    extra: "A violation is a traffic infraction with no demerit points, and officers may not stop a vehicle for tint alone. A court may dismiss the summons if the tint is corrected before the court date."
+    cite: "Code of Virginia section 46.2-1052"
+    sources:
+      - {label: "Section 46.2-1052 (Virginia Legislative Information System)", url: "https://law.lis.virginia.gov/vacode/title46.2/section46.2-1052/"}
+  - slug: washington
+    name: Washington
+    abbr: WA
+    front: 24
+    front_text: "At least 24% net light transmission, with one sheet of film per window."
+    back: {car: 24, mpv: any}
+    rear: {car: 24, mpv: any}
+    rear_text: "At least 24% on cars. Trucks, motor homes and multipurpose passenger vehicles may go darker behind the driver. Mirrors on both sides that show 200 feet behind are required."
+    windshield: "A transparent strip in the top 6 inches, outside the AS-1 area. Clear UV film is allowed."
+    reflect: "35% or less. Mirror-finish film and red, gold, yellow or black material are banned, as is spray-on or brush-on tint."
+    tolerance: "None stated in the statute."
+    medical: "Darker film is allowed on all windows and the top 6 inches of the windshield with written verification from a licensed physician."
+    extra: "A tint business must put a sticker with its name and tax number on the driver's door post."
+    cite: "Revised Code of Washington section 46.37.430"
+    sources:
+      - {label: "RCW 46.37.430 (Washington State Legislature)", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=46.37.430"}
+  - slug: arizona
+    name: Arizona
+    abbr: AZ
+    front: 33
+    front_text: "Film is allowed if the window has 33% light transmission, plus or minus 3."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness with mirrors on both sides that show 200 feet to the rear, or with film that stays within the reflectance limit."
+    windshield: "A transparent strip at the top only. Its lower edge must sit at least 29 inches above the driver's seat, and it may not be red or amber."
+    reflect: "Luminous reflectance of 35% or less, plus or minus 3."
+    tolerance: "The statute states both figures as plus or minus 3."
+    medical: "The Arizona Department of Transportation can issue an exemption with a written statement from a licensed physician."
+    extra: "Sellers and installers must tell buyers that film on the driver and passenger side windows may be illegal in other states."
+    cite: "Arizona Revised Statutes section 28-959.01"
+    sources:
+      - {label: "A.R.S. 28-959.01 (Arizona State Legislature)", url: "https://azleg.gov/ars/28/00959-01.htm"}
+  - slug: tennessee
+    name: Tennessee
+    abbr: TN
+    front: 35
+    front_text: "At least 35% visible light transmittance."
+    back: {car: 35, mpv: 35}
+    rear: {car: 35, mpv: 35}
+    rear_text: "At least 35%. Factory privacy glass that federal rules allow on a vehicle model is exempt."
+    windshield: "At least 70%, apart from the manufacturer's standard shade band."
+    reflect: "The statute does not address reflectance."
+    tolerance: "None stated. Officers may carry out a field comparison test."
+    medical: "The Department of Safety can grant an exemption on a physician's statement, reviewed by its medical review board, and issues a certificate or decal."
+    extra: "A violation is a Class C misdemeanor. Installers must put a compliance label in the lower right corner of the driver's window. Vehicles registered in another state that meet that state's rules are exempt."
+    cite: "Tennessee Code Annotated section 55-9-107"
+    sources:
+      - {label: "Tenn. Code Ann. 55-9-107 (Justia)", url: "https://law.justia.com/codes/tennessee/2018/title-55/chapter-9/part-1/section-55-9-107/"}
+  - slug: massachusetts
+    name: Massachusetts
+    abbr: MA
+    front: 35
+    front_text: "At least 35% visible light transmittance."
+    back: {car: 35, mpv: 35}
+    rear: {car: 35, mpv: 35}
+    rear_text: "At least 35%, with two outside mirrors."
+    windshield: "A transparent strip in the top 6 inches only."
+    reflect: "No more than 35% visible light reflectance."
+    tolerance: "None stated in the statute."
+    medical: "The Registry's medical advisory board can grant an exemption when a physician attests that the owner or driver is light sensitive. A sticker is issued for the side window."
+    extra: "The fine is up to 250 dollars, and a third conviction can bring a licence suspension of up to 90 days. Vehicles registered outside Massachusetts are exempt."
+    cite: "Massachusetts General Laws chapter 90, section 9D"
+    sources:
+      - {label: "M.G.L. chapter 90, section 9D (Massachusetts Legislature)", url: "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section9D"}
+  - slug: indiana
+    name: Indiana
+    abbr: IN
+    front: 30
+    front_text: "At least 30% visible light transmittance."
+    back: {car: any, mpv: any}
+    rear: {car: 30, mpv: 30}
+    rear_text: "At least 30%. The statute lists the windshield, front door windows and rear window, and does not list the rear side windows."
+    windshield: "Tint only at the top, no lower than the AS-1 line."
+    reflect: "No more than 25% solar reflectance."
+    tolerance: "None stated in the statute."
+    medical: "A certificate from an Indiana physician or optometrist exempts a vehicle whose owner or regular passenger must be shielded from the sun. It is renewed every year and carried in the vehicle."
+    extra: "Police may stop a vehicle to check its tint, but may not search or detain it for a tint violation alone."
+    cite: "Indiana Code section 9-19-19-4"
+    sources:
+      - {label: "IC 9-19-19-4 (Justia)", url: "https://law.justia.com/codes/indiana/title-9/article-19/chapter-19/section-9-19-19-4"}
+      - {label: "What is the Indiana law concerning tinted windows (State of Indiana)", url: "https://faqs.in.gov/hc/en-us/articles/115005064087-What-is-the-Indiana-law-concerning-tinted-windows"}
+  - slug: missouri
+    name: Missouri
+    abbr: MO
+    front: 35
+    front_text: "Light transmission of 35% or more, plus or minus 3."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "The statute limits only the windshield and the windows beside the driver. It sets no figure for windows behind the driver."
+    windshield: "No film, apart from the tinted upper band the manufacturer normally applies."
+    reflect: "Luminous reflectance of 35% or less, plus or minus 3."
+    tolerance: "The statute states both figures as plus or minus 3."
+    medical: "The Department of Public Safety issues a permit for darker front windows when a physician prescribes it for a serious medical condition."
+    extra: "A violation is a class C misdemeanor. Vehicles with historic plates are exempt."
+    cite: "Revised Statutes of Missouri section 307.173"
+    sources:
+      - {label: "RSMo 307.173 (Missouri Revisor of Statutes)", url: "https://revisor.mo.gov/main/OneSection.aspx?section=307.173"}
+  - slug: maryland
+    name: Maryland
+    abbr: MD
+    front: 35
+    front_text: "Film added after manufacture must let through at least 35% of light."
+    back: {car: 35, mpv: any}
+    rear: {car: 35, mpv: any}
+    rear_text: "At least 35% on passenger cars. On multipurpose vehicles and trucks the limit applies only to the windows beside the driver."
+    windshield: "No film below the AS-1 line or below the top 5 inches."
+    reflect: "The subsection read for this page gives no reflectance figure."
+    tolerance: "None stated in the statute."
+    medical: "A written certification from a Maryland physician, in the State Police format, exempts the vehicle. It is valid for up to 2 years, or indefinitely for a permanent condition."
+    extra: "An officer can issue a citation and a safety equipment repair order. Easily removed shades that protect a child under 10 are allowed."
+    cite: "Maryland Transportation Article section 22-406"
+    sources:
+      - {label: "Transportation Article 22-406 (Maryland General Assembly)", url: "https://mgaleg.maryland.gov/2026RS/Statute_Web/gtr/22-406.pdf"}
+  - slug: wisconsin
+    name: Wisconsin
+    abbr: WI
+    front: 50
+    front_text: "Film and glass together must pass at least 50% of visible light."
+    back: {car: 35, mpv: 35}
+    rear: {car: 35, mpv: 35}
+    rear_text: "At least 35%. If the rear window passes less than 60%, the vehicle needs outside mirrors on both sides."
+    windshield: "Film only above the manufacturer's AS-1 mark. If the windshield has no mark, no film is allowed."
+    reflect: "Film may not be reflective."
+    tolerance: "Officers must allow a tolerance of 3 points."
+    medical: "With a written statement from a treating physician, front side windows may go down to 35%. Keep the statement in the vehicle."
+    extra: "The rule makes no distinction between cars and SUVs or trucks. Factory tinted glass is allowed."
+    cite: "Wisconsin Administrative Code Trans 305.32 and 305.34"
+    sources:
+      - {label: "Trans 305.32, side and rear windows (Wisconsin Legislature)", url: "https://docs.legis.wisconsin.gov/code/admin_code/trans/305/ii/32"}
+      - {label: "Trans 305.34, windshields (Wisconsin Legislature)", url: "https://docs.legis.wisconsin.gov/code/admin_code/trans/305/ii/34"}
+  - slug: colorado
+    name: Colorado
+    abbr: CO
+    front: 27
+    front_text: "At least 27% light transmittance."
+    back: {car: 27, mpv: 27}
+    rear: {car: 27, mpv: 27}
+    rear_text: "At least 27%. Windows behind the driver may go darker only if the front side windows and windshield each pass at least 70%."
+    windshield: "At least 70%. A non-transparent strip is allowed in the top 4 inches if it is not red or amber."
+    reflect: "Metallic and mirrored film is banned on every window."
+    tolerance: "None stated in the statute."
+    medical: "The section read for this page does not set out a medical exemption."
+    extra: "Driving with illegal tint is a class B traffic infraction, and installing it is a class A traffic infraction. The limits apply to vehicles registered in Colorado."
+    cite: "Colorado Revised Statutes section 42-4-227"
+    sources:
+      - {label: "C.R.S. 42-4-227 (Colorado Public Law)", url: "https://colorado.public.law/statutes/crs_42-4-227"}
