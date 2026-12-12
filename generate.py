@@ -30,7 +30,7 @@ SITE = "https://glassfilmchart.com"
 SITE_NAME = "GlassFilmChart"
 DOMAIN = "glassfilmchart.com"
 EMAIL = "info@glassfilmchart.com"
-CSS_V = "2"
+CSS_V = "3"
 
 # Analytics and ads stay off until the IDs exist. With GA_ID set, the consent
 # block is emitted first in <head>, before any Google tag (see head()).
