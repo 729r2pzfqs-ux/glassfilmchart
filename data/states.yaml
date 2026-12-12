@@ -332,3 +332,147 @@ states:
     cite: "Colorado Revised Statutes section 42-4-227"
     sources:
       - {label: "C.R.S. 42-4-227 (Colorado Public Law)", url: "https://colorado.public.law/statutes/crs_42-4-227"}
+  - slug: minnesota
+    name: Minnesota
+    abbr: MN
+    front: 50
+    front_text: "At least 50% light transmittance."
+    back: {car: 50, mpv: 50}
+    rear: {car: 50, mpv: 50}
+    rear_text: "At least 50%. The rear window of a pickup truck and the windows behind the driver's seat of a van are exempt. The statute does not name SUVs."
+    windshield: "No material that reduces light transmittance or adds reflectance."
+    reflect: "Luminous reflectance of no more than 20%. A highly reflective or mirrored look is banned on every window."
+    tolerance: "The statute states both figures as plus or minus 3."
+    medical: "A prescription or physician's statement that gives the minimum transmittance allowed. It expires after at most 2 years unless the condition is permanent."
+    extra: "Film must carry a permanent marking that shows its transmittance and reflectance. Factory glass that meets the federal standard is exempt."
+    cite: "Minnesota Statutes section 169.71, subdivisions 4 and 4a"
+    sources:
+      - {label: "Section 169.71 (Minnesota Revisor of Statutes)", url: "https://www.revisor.mn.gov/statutes/2025/cite/169.71/subd/169.71.4a"}
+  - slug: south-carolina
+    name: South Carolina
+    abbr: SC
+    front: 27
+    front_text: "At least 27% light transmission through film and factory glass together."
+    back: {car: 27, mpv: any}
+    rear: {car: 27, mpv: any}
+    rear_text: "At least 27% on cars and pickup trucks. Windows behind the driver on multipurpose passenger vehicles, other trucks and recreational vehicles are exempt."
+    windshield: "A strip above the AS-1 line only. If no AS-1 line is visible, no film is allowed."
+    reflect: "Film must be non-reflective and may not be red, yellow or amber."
+    tolerance: "None stated in the statute."
+    medical: "An affidavit signed by a South Carolina physician or optometrist, kept in the vehicle and renewed every 2 years."
+    extra: "Each tinted window needs a certificate of compliance in its lower right corner. An owner or driver faces a fine of up to 200 dollars."
+    cite: "South Carolina Code of Laws section 56-5-5015"
+    sources:
+      - {label: "S.C. Code 56-5-5015 (Justia)", url: "https://law.justia.com/codes/south-carolina/2021/title-56/chapter-5/section-56-5-5015/"}
+  - slug: alabama
+    name: Alabama
+    abbr: AL
+    front: 32
+    front_text: "At least 32% light transmission."
+    back: {car: 32, mpv: any}
+    rear: {car: 32, mpv: any}
+    rear_text: "At least 32% on passenger cars and station wagons. Multipurpose and recreational vehicles may have darker tint behind the driver, with outside mirrors on both sides."
+    windshield: "Transparent material in the upper 6 inches only."
+    reflect: "No more than 20% reflectance."
+    tolerance: "A tolerance of 3 points applies."
+    medical: "The state can grant an exemption for certain medical conditions certified by a physician."
+    extra: "Tint must carry a visible compliance sticker fixed by the tint dealer. The manufacturer's label decides whether a vehicle counts as multipurpose."
+    cite: "Code of Alabama, Title 32, Chapter 5C"
+    sources:
+      - {label: "Alabama tinting regulations (Alabama Law Enforcement Agency)", url: "https://www.alea.gov/dps/highway-patrol/alabama-tinting-regulations"}
+  - slug: louisiana
+    name: Louisiana
+    abbr: LA
+    front: 25
+    front_text: "At least 25% light transmission, tolerances included."
+    back: {car: 25, mpv: any}
+    rear: {car: 12, mpv: any}
+    rear_text: "At least 12% on cars. Windows behind the driver on trucks, buses, motor homes and multipurpose passenger vehicles are exempt."
+    windshield: "Transparent material in the top 5 inches only, not red or amber."
+    reflect: "No more than 20% luminous reflectance."
+    tolerance: "The statute says its figures already include all tolerances."
+    medical: "The section read for this page does not set out the medical exemption. Louisiana State Police handles exemption applications."
+    extra: "Fines for drivers run up to 150 dollars for a first offence, 250 for a second and 350 after that. The installer's label goes in the lower right corner of the driver's window."
+    cite: "Louisiana Revised Statutes 32:361.1"
+    sources:
+      - {label: "R.S. 32:361.1 (Louisiana State Legislature)", url: "https://legis.la.gov/Legis/Law.aspx?d=88294"}
+  - slug: kentucky
+    name: Kentucky
+    abbr: KY
+    front: 35
+    front_text: "At least 35% light transmittance."
+    back: {car: 18, mpv: 8}
+    rear: {car: 18, mpv: 8}
+    rear_text: "At least 18% on cars and 8% on multipurpose passenger vehicles. A rear window you cannot see through requires side mirrors on both sides."
+    windshield: "A transparent strip above the AS-1 area, or film that passes at least 70% and is not red or yellow."
+    reflect: "No more than 25% on front side windows and 35% on windows behind the driver."
+    tolerance: "The limits allow a tolerance of plus or minus 3 points."
+    medical: "The statute contains no medical exemption."
+    extra: "The installer must fix a compliance label to the inside of the driver's door jamb. This version of the law took effect on 15 July 2024."
+    cite: "Kentucky Revised Statutes section 189.110"
+    sources:
+      - {label: "KRS 189.110 (Justia copy of the 2024 statute)", url: "https://statecodesfiles.justia.com/kentucky/2024/chapter-189/section-189-110/section-189-110.pdf"}
+  - slug: oregon
+    name: Oregon
+    abbr: OR
+    front: 35
+    front_text: "Total light transmittance through window and film of 35% or more. The film itself must pass 50% or more."
+    back: {car: 35, mpv: any}
+    rear: {car: 35, mpv: any}
+    rear_text: "At least 35% on cars. Multipurpose passenger vehicles may go darker behind the driver if they have a mirror on each side."
+    windshield: "Tint in the top 6 inches only."
+    reflect: "13% or less. Mirror-finish film, red, gold, yellow, amber or black material, and brush-on or spray-on tint are banned."
+    tolerance: "None stated in the statute."
+    medical: "A signed affidavit, prescription or letter from a physician or optometrist, kept in the vehicle."
+    extra: "The installer must give you a certificate showing the film's transmittance and reflectance. Keep it in the vehicle."
+    cite: "Oregon Revised Statutes section 815.221"
+    sources:
+      - {label: "ORS 815.221 (Oregon Public Law)", url: "https://oregon.public.law/statutes/ors_815.221"}
+  - slug: oklahoma
+    name: Oklahoma
+    abbr: OK
+    front: 25
+    front_text: "At least 25% light transmission."
+    back: {car: 25, mpv: 25}
+    rear: {car: 25, mpv: 25}
+    rear_text: "At least 25%. Vehicles built before the 1996 model year may go down to 10% behind the driver with mirrors on both sides."
+    windshield: "Transparent material above the AS-1 line or in the top 5 inches, whichever is higher, not red or amber."
+    reflect: "No more than 25% luminous reflectance."
+    tolerance: "None stated in the statute."
+    medical: "The Commissioner of Public Safety can issue an exemption with a physician's written attestation."
+    extra: "A violation is a misdemeanor. The seller or installer must certify in writing that the film meets the limits."
+    cite: "Oklahoma Statutes Title 47, section 12-422"
+    sources:
+      - {label: "47 O.S. 12-422 (Justia)", url: "https://law.justia.com/codes/oklahoma/title-47/section-47-12-422/"}
+  - slug: utah
+    name: Utah
+    abbr: UT
+    front: 35
+    front_text: "At least 35% light transmittance."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness. A vehicle with tint on any window needs mirrors on both sides."
+    windshield: "At least 70%. A non-transparent strip is allowed in the top 4 inches or down to the AS-1 line."
+    reflect: "A metallic or mirrored appearance is banned on every window."
+    tolerance: "A variance of up to 5 points applies when an officer meters the front side windows."
+    medical: "The section contains no medical exemption."
+    extra: "This version of the law took effect on 7 May 2025."
+    cite: "Utah Code section 41-6a-1635"
+    sources:
+      - {label: "Utah Code 41-6a-1635 (Utah State Legislature)", url: "https://le.utah.gov/xcode/Title41/Chapter6A/C41-6a-S1635_2025050720250507.html"}
+  - slug: nevada
+    name: Nevada
+    abbr: NV
+    front: 35
+    front_text: "Total light transmission of at least 35%, and the window must be non-reflective."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Any darkness if the vehicle has outside mirrors on each side that show 200 feet to the rear."
+    windshield: "A strip at the top only. Its lower edge must sit at least 29 inches above the driver's seat, and it may not be red or amber."
+    reflect: "Front side windows must be non-reflective."
+    tolerance: "The statute allows a tolerance of 7%."
+    medical: "The statute lets the DMV create exemptions by regulation. It does not set out a medical exemption itself."
+    extra: "A tint violation is not a moving violation. The limits apply to vehicles registered in Nevada."
+    cite: "Nevada Revised Statutes 484D.440"
+    sources:
+      - {label: "NRS 484D.440 (Nevada Public Law)", url: "https://nevada.public.law/statutes/nrs_484d.440"}
