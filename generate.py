@@ -710,7 +710,7 @@ def build_guides():
 <h1>{esc(g['h1'])}</h1>
 <p class="answer">{g['answer']}</p>
 <div class="prose">{secs}</div>
-{shop_box(g['slug']) if g['group'] == 'home' else ''}
+{shop_box(g['slug']) if g['group'] == 'home' and g.get('shop', True) else ''}
 {fq}
 {rel}
 <p class="updated">Last updated {UPDATED}</p>"""
