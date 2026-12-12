@@ -35,6 +35,7 @@ CSS_V = "3"
 # Analytics and ads stay off until the IDs exist. With GA_ID set, the consent
 # block is emitted first in <head>, before any Google tag (see head()).
 GA_ID = "G-C5R70TBTSY"
+AHREFS_KEY = "ApGcYoxVb3YgPm2ejY1vng"   # Ahrefs Web Analytics (cookieless)
 ADSENSE_PUB = ""          # e.g. ca-pub-5861928596436289 once the site is approved
 AMAZON_TAG = ""           # Amazon Associates tag once this site is on the account
 CONSENT_DENIED_REGIONS = [
@@ -142,6 +143,8 @@ def head(title, desc, path, ld=None, noindex=False):
     if ADSENSE_PUB:
         ads = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/'
                f'adsbygoogle.js?client={ADSENSE_PUB}" crossorigin="anonymous"></script>\n')
+    ahrefs = (f'<script src="https://analytics.ahrefs.com/analytics.js" data-key="{AHREFS_KEY}" async></script>\n'
+              if AHREFS_KEY else "")
     robots = '<meta name="robots" content="noindex,follow">\n' if noindex else ""
     lds = "".join(ldjson(o) for o in (ld or []))
     return f"""<!DOCTYPE html>
@@ -149,7 +152,7 @@ def head(title, desc, path, ld=None, noindex=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{consent}{ads}{analytics}<title>{esc(title)}</title>
+{consent}{ads}{analytics}{ahrefs}<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 {robots}<link rel="canonical" href="{esc(canon)}">
 <meta property="og:type" content="website">
@@ -1160,7 +1163,7 @@ def build_static_pages():
 <h2>Hosting and server logs</h2>
 <p>The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address when your browser requests a page, as described in GitHub's privacy statement.</p>
 <h2>Analytics and advertising</h2>
-<p>We may use analytics to count visits and advertising to fund the site. Where these services set cookies or process personal data, visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent first, and nothing is stored for those purposes until consent is given. Third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalised advertising at <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>.</p>
+<p>We use Google Analytics and Ahrefs Web Analytics to count visits. Ahrefs Web Analytics sets no cookies and does not identify individual visitors. We may use advertising to fund the site. Where these services set cookies or process personal data, visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent first, and nothing is stored for those purposes until consent is given. Third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalised advertising at <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>.</p>
 <h2>Affiliate links</h2>
 <p>Some pages may contain affiliate links. If you buy through such a link we may earn a commission at no extra cost to you. Affiliate links are marked as sponsored.</p>
 <h2>Your rights</h2>
