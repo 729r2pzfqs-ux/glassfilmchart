@@ -717,3 +717,85 @@ states:
     cite: "Code of the District of Columbia section 50-2207.02"
     sources:
       - {label: "D.C. Code 50-2207.02 (Council of the District of Columbia)", url: "https://code.dccouncil.gov/us/dc/council/code/sections/50-2207.02"}
+  - slug: connecticut
+    name: Connecticut
+    abbr: CT
+    front: 35
+    front_text: "Total light transmission of at least 35%, and the window may not look mirror-like."
+    back: {car: 35, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "Exempt if the vehicle has outside mirrors on both sides that show 200 feet to the rear. Without them the limit is 35%."
+    windshield: "Transparent material at the top only. Its lower edge must sit at least 29 inches above the driver's seat, and it may not be red or amber."
+    reflect: "Luminous reflectance of 27% on front side windows and 21% on windows behind the driver, each plus or minus 3."
+    tolerance: "The statute states its limits as plus or minus 3."
+    medical: "The Commissioner of Motor Vehicles can grant an exemption with written documentation from a Connecticut physician or optometrist."
+    extra: "Windows behind the driver on trucks, buses and multipurpose passenger vehicles are exempt if the vehicle has mirrors on both sides. A violation is an infraction, and the tint must be removed and the vehicle shown to police within 60 days."
+    cite: "Connecticut General Statutes section 14-99g"
+    sources:
+      - {label: "Chapter 246, section 14-99g (Connecticut General Assembly)", url: "https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-99g"}
+  - slug: north-dakota
+    name: North Dakota
+    abbr: ND
+    front: 35
+    front_text: "Light transmittance of at least 35% through tint and window together."
+    back: {car: any, mpv: any}
+    rear: {car: any, mpv: any}
+    rear_text: "The limit does not apply to windows behind the driver if the vehicle has outside mirrors on both sides."
+    windshield: "At least 70%. Non-reflective tint is allowed above the AS-1 line or in the top 5 inches."
+    reflect: "The section gives no reflectance figure. The windshield strip must be non-reflective."
+    tolerance: "None stated in the statute."
+    medical: "The section contains no medical exemption."
+    extra: "The same section requires a windshield and working wipers."
+    cite: "North Dakota Century Code section 39-21-39"
+    sources:
+      - {label: "N.D.C.C. chapter 39-21 (North Dakota Legislative Branch)", url: "https://ndlegis.gov/cencode/t39c21.pdf"}
+  - slug: rhode-island
+    name: Rhode Island
+    abbr: RI
+    front: 70
+    front_text: "At least 70% total visible light transmittance. Factory glass is usually 70 to 80%, so most added film is illegal."
+    back: {car: 70, mpv: any}
+    rear: {car: 70, mpv: any}
+    rear_text: "At least 70% on cars. Trucks, buses, campers and multipurpose vehicles may be tinted behind the driver if they have two outside mirrors."
+    windshield: "Transparent material in the top 6 inches only."
+    reflect: "The DMV page gives no reflectance figure."
+    tolerance: "None stated."
+    medical: "The DMV issues a sticker or certificate on an affidavit signed by a physician or optometrist. Medical exemptions do not apply to the windshield."
+    extra: "An installer must put a label with its name and the light transmittance in the lower left corner of the front window."
+    cite: "Rhode Island General Laws chapter 31-23.3"
+    sources:
+      - {label: "Tinted windows (Rhode Island DMV)", url: "https://dmv.ri.gov/node/1636"}
+      - {label: "R.I. Gen. Laws 31-23.3-2 (Rhode Island General Assembly)", url: "https://webserver.rilegislature.gov/Statutes/TITLE31/31-23.3/31-23.3-2.htm"}
+  - slug: mississippi
+    name: Mississippi
+    abbr: MS
+    front: 28
+    front_text: "Light transmittance of 28% or more, certified by a label on the windshield."
+    back: {car: 28, mpv: any}
+    rear: {car: 28, mpv: any}
+    rear_text: "At least 28% on cars. Windows behind the front side windows on pickups, vans, SUVs, motor homes and multipurpose vehicles may be darker, within federal minimums."
+    windshield: "No tint, apart from the sun shield at the top that manufacturers may install under federal law."
+    reflect: "Glazing with a mirrored effect is banned on every window."
+    tolerance: "None stated in the statute."
+    medical: "A free certificate is issued through county tax collectors on a physician's or optometrist's affidavit, and must be displayed on the dashboard."
+    extra: "An official tint inspection station tests the windows and fixes the compliance label to the lower left corner of the windshield for a 5 dollar fee. This version of the law took effect on 1 July 2026."
+    cite: "Mississippi Code section 63-7-59, as amended by Senate Bill 2453 of 2026"
+    sources:
+      - {label: "Senate Bill 2453 (2026), as sent to the Governor (LegiScan)", url: "https://legiscan.com/MS/text/SB2453"}
+  - slug: new-mexico
+    name: New Mexico
+    abbr: NM
+    front: 20
+    front_text: "Non-reflective film with at least 20% light transmission, on vehicles with a mirror on each side."
+    back: {car: 20, mpv: any}
+    rear: {car: 20, mpv: any}
+    rear_text: "At least 20% on cars. The limit does not apply behind the driver on multipurpose passenger vehicles, buses, recreational vehicles and motor homes."
+    windshield: "Non-reflective film that is not red, yellow or amber. The older text of the statute allows it only above the AS-1 line or in the top 5 inches. A 2023 bill text sets a 70% minimum instead, so check the current statute for the windshield."
+    reflect: "Film must be non-reflective."
+    tolerance: "None stated in the statute."
+    medical: "An affidavit signed by a New Mexico physician or optometrist, kept in the vehicle."
+    extra: "Film must carry a permanent label with the maker and its light transmission in the lower left corner of the window."
+    cite: "New Mexico Statutes section 66-3-846.1"
+    sources:
+      - {label: "NMSA 66-3-846.1 (Justia copy of the 2006 statute)", url: "https://law.justia.com/codes/new-mexico/2006/nmrc/jd_66-3-8461-17fcf.html"}
+      - {label: "House Bill 286 (2023), text of the section (New Mexico Legislature)", url: "https://nmlegis.gov/Sessions/23%20Regular/final/HB0286.PDF"}
