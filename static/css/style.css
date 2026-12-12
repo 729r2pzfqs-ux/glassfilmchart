@@ -156,6 +156,8 @@ td .dot::after { content: ""; position: absolute; inset: 0; background: #07090b;
 /* Calculator */
 .calc { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 20px; max-width: 720px; margin: 0 0 24px; }
 .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.calc-grid > div { display: flex; flex-direction: column; }
+.calc-grid > div > input, .calc-grid > div > select { margin-top: auto; height: 48px; box-sizing: border-box; }
 .calc label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 6px; }
 .calc .hint { font-weight: 400; color: var(--muted); font-size: 13.5px; display: block; }
 .calc input[type=number], .calc select { font: inherit; width: 100%; padding: 11px 12px; border: 1px solid #B9C4C6; border-radius: 8px; background: #fff; color: var(--ink); }
