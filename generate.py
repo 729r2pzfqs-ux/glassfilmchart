@@ -33,7 +33,7 @@ CSS_V = "1"
 
 # Analytics and ads stay off until the IDs exist. With GA_ID set, the consent
 # block is emitted first in <head>, before any Google tag (see head()).
-GA_ID = ""
+GA_ID = "G-C5R70TBTSY"
 ADSENSE_PUB = ""          # e.g. ca-pub-5861928596436289 once the site is approved
 AMAZON_TAG = ""           # Amazon Associates tag once this site is on the account
 CONSENT_DENIED_REGIONS = [
